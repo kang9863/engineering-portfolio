@@ -1,11 +1,106 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Login logic · Five implementation patterns · Munsik Kang</title><link rel="stylesheet" href="../styles.css"><link rel="icon" href="../assets/favicon.svg"></head>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Authentication and login logic analysis — Five implementation patterns · Munsik Kang</title><link href="../styles.css" rel="stylesheet"/><link href="../assets/favicon.svg" rel="icon"/></head>
 <body><div class="reader"><div class="reader-head"><a href="../">Munsik Kang / Portfolio</a><a href="../#reports">All 42 entries ↗</a></div>
 <details class="directory"><summary>Browse the library · 42</summary>
-<input type="search" aria-label="Filter titles" placeholder="Find a title…"><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop · Team project</a><a href="sql-injection-report-sample.html">SQL injection · Report sample</a><a href="xss-report-sample.html">Cross-site scripting · Report sample</a><a href="auth-login-logic-analysis.html">Login logic · Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">A multi-model MCP workspace</a><a href="qwen-python-runtime.html">Qwen · A shared Python launcher</a><a href="claude-local-orchestration.html">Claude Hub and local language models</a><a href="ai-execution-evidence.html">Execution status and evidence</a><a href="ai-role-orchestration-design.html">AI roles and human review</a><a href="ai-quant-orchestrator-design.html">Quantitative research · Architecture study</a><a href="README.html">Munsik Kang · Portfolio guide</a><a href="SECURITY.html">Publication policy</a><a href="field-cheatsheet.html">Field notes · Recording observations</a><a href="gdb-pwndbg.html">GDB and pwndbg · Debugging vocabulary</a><a href="ida-shortcuts.html">IDA Free · Reading binary analysis notes</a><a href="nmap-commands.html">Nmap · Inventory terminology</a><a href="pwn-checklist.html">Memory safety · Study checklist</a><a href="web-pentest-checklist.html">Web security · Review principles</a><a href="web-pentest-commands.html">Web tools · Reading an HTTP record</a><a href="ai-mcp-bughunting-workflow.html">AI and MCP · Workflow records</a><a href="b-track-learning-map.html">Track B · Learning map</a><a href="bof01-writeup.html">BOF01 · Stack memory fundamentals</a><a href="bof11-ida-gdb-writeup.html">BOF11 · Static and runtime evidence</a><a href="cve-2021-41773-path-traversal.html">Apache HTTP Server · CVE-2021-41773</a><a href="dreamhack-dream-casino.html">DreamHack · Dream Casino</a><a href="dreamhack-xss-writeup.html">DreamHack · Browser security series</a><a href="htb-blue-writeup.html">TryHackMe · Blue</a><a href="htb-forest-writeup.html">Hack The Box · Forest</a><a href="htb-search-writeup.html">Hack The Box · Search</a><a href="htb-spookifier-ssti.html">Hack The Box · Spookifier</a><a href="kisa-training-certificates.html">KISA Academy · Four courses, 252 hours</a><a href="mobile-hacking-writeup.html">Android · UnCrackable and AndroGoat</a><a href="nessus-ids-practice.html">Nessus and intrusion detection</a><a href="recon-ad-attack-path.html">Active Directory · Trust relationships</a><a href="reversing-solver-writeup.html">Reverse engineering · Python models</a><a href="system-hacking-writeup.html">BOF02 · Buffer boundaries</a><a href="thm-cod-caper-writeup.html">TryHackMe · The Cod Caper</a><a href="thm-ice-windows-privesc.html">TryHackMe · ICE</a><a href="thm-linux-privesc-review.html">TryHackMe · Linux permissions review</a><a href="web-fuzzing-xss-review-notes.html">Web review · Input, rendering and access</a><a href="windows-lpe-topic1.html">Windows security · The privilege model</a></div></details>
+<input aria-label="Filter titles" placeholder="Find a title…" type="search"/><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop team project and use of AI tools</a><a href="sql-injection-report-sample.html">Vulnerability analysis report — SQL injection</a><a href="xss-report-sample.html">Vulnerability analysis report — Cross-site scripting (XSS)</a><a href="auth-login-logic-analysis.html">Authentication and login logic analysis — Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">Configuring a multi-LLM MCP analysis workbench</a><a href="qwen-python-runtime.html">Qwen Python launcher and shared runtime settings</a><a href="claude-local-orchestration.html">Claude Hub and local LLM configuration for security analysis</a><a href="ai-execution-evidence.html">AI tool execution status and evidence management</a><a href="ai-role-orchestration-design.html">Designing AI roles and the review process</a><a href="ai-quant-orchestrator-design.html">Designing an AI quantitative research orchestrator</a><a href="README.html">Munsik Kang · Security portfolio</a><a href="SECURITY.html">Security and publication policy</a><a href="field-cheatsheet.html">Practical reference sheet</a><a href="gdb-pwndbg.html">GDB / pwndbg</a><a href="ida-shortcuts.html">IDA Free / Binary analysis</a><a href="nmap-commands.html">Nmap commands</a><a href="pwn-checklist.html">Pwn checklist</a><a href="web-pentest-checklist.html">Web penetration testing checklist</a><a href="web-pentest-commands.html">Web penetration testing commands</a><a href="ai-mcp-bughunting-workflow.html">AI/MCP-based bug hunting workflow</a><a href="b-track-learning-map.html">Security learning map and related documents</a><a href="bof01-writeup.html">BOF01 write-up — Basic stack buffer overflow</a><a href="bof11-ida-gdb-writeup.html">BOF11 write-up — Analysis with IDA and GDB</a><a href="cve-2021-41773-path-traversal.html">CVE-2021-41773 — Apache path traversal analysis</a><a href="dreamhack-dream-casino.html">DreamHack write-up — Dream Casino (MT19937 random number prediction)</a><a href="dreamhack-xss-writeup.html">DreamHack write-up — XSS series</a><a href="htb-blue-writeup.html">THM Blue write-up — EternalBlue / MS17-010</a><a href="htb-forest-writeup.html">Hack The Box write-up — Forest</a><a href="htb-search-writeup.html">Hack The Box write-up — Search</a><a href="htb-spookifier-ssti.html">HTB Spookifier write-up — SSTI (Mako template)</a><a href="kisa-training-certificates.html">KISA Academy training record</a><a href="mobile-hacking-writeup.html">Mobile application security analysis report — jadx-gui and Frida</a><a href="nessus-ids-practice.html">Nessus and IDS lab results</a><a href="recon-ad-attack-path.html">Reconnaissance and Active Directory attack paths</a><a href="reversing-solver-writeup.html">Reverse engineering solver — IDA analysis and Python reimplementation</a><a href="system-hacking-writeup.html">Systems security write-up — BOF02 (stack buffer overflow)</a><a href="thm-cod-caper-writeup.html">THM The Cod Caper analysis — SQL injection, SSH and a local binary</a><a href="thm-ice-windows-privesc.html">THM ICE write-up — Windows follow-up analysis and privilege escalation</a><a href="thm-linux-privesc-review.html">THM Linux privilege escalation review notes</a><a href="web-fuzzing-xss-review-notes.html">Web fuzzing, XSS and IDOR review notes</a><a href="windows-lpe-topic1.html">Windows LPE Topic 1 — The permissions model</a></div></details>
 <script>const search=document.querySelector('input');search.oninput=()=>{for(const a of document.querySelectorAll('.directory a'))a.hidden=!a.textContent.toLowerCase().includes(search.value.toLowerCase().trim())}</script>
-<main><p class="eyebrow">Lab summary · 05 / 42</p><h1>Login logic · Five implementation patterns</h1><p class="standfirst">A comparison of how applications represent identity and maintain sign-in state.</p>
-<nav class="toc"><a href="#part0">Separate decisions</a><a href="#part2">Report structure</a></nav><h2 id="part0">Separate decisions</h2><p>A login screen, a server-side session and a permission check answer different questions. A visible page change is weak evidence about which account the server recognizes.</p><h2 id="part2">Report structure</h2><p>For each pattern, distinguish expected behavior, observed behavior and the trust decision made by the server. Keep session values and account identifiers out of shared examples.</p>
-<p class="edition">English adaptation · Study summary. Operational steps and command lists are omitted.</p>
-</main><nav class="neighbors"><a href="xss-report-sample.html"><small>← Previous</small>Cross-site scripting · Report sample</a><a href="multi-llm-mcp-workbench.html"><small>Next →</small>A multi-model MCP workspace</a></nav></div></body></html>
+<main><p class="eyebrow">Translated excerpt · 05 / 42</p><h1>Authentication and login logic analysis — Five implementation patterns</h1><aside class="notice">Selected passages translated from the Korean original. Operational material is omitted. Section numbers follow the original.</aside><nav class="toc"><a href="#part0">1. Overview</a><a href="#part1">2. Analysis objectives</a><a href="#part2">3. Basic concepts</a><a href="#part3">8. Impact</a><a href="#part4">9. Remediation</a></nav>
+<h2 id="part0">1. Overview</h2>
+<p>Login may look like a simple comparison of an ID and password. In practice, it is a critical security boundary connecting identification, authentication, session issuance, token validation and password storage.</p>
+<p>This report analyzes five patterns of SQL-based login logic used in training. For each pattern, I documented which queries and comparison logic receive the input, what vulnerabilities can arise and what to check for a secure implementation.</p>
+<h2 id="part1">2. Analysis objectives</h2>
+<ul>
+<li>Understand the difference between an authentication identifier and proof of identity through the code flow.</li>
+<li>Analyze SQL injection, account enumeration and password storage risks in each type of login logic.</li>
+<li>Document the distinct problems solved by hashes, salts, sessions and JWTs.</li>
+<li>Write a review routine for login and membership features from a bug hunter’s perspective.</li>
+</ul>
+<h2 id="part2">3. Basic concepts</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Meaning</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identification</td>
+<td>Determine who the user is</td>
+<td><code>id</code>, <code>email</code>, <code>username</code></td>
+</tr>
+<tr>
+<td>Authentication</td>
+<td>Prove the user is who they claim to be</td>
+<td><code>password</code>, OTP, WebAuthn</td>
+</tr>
+<tr>
+<td>Authorization</td>
+<td>Determine what an authenticated user may do</td>
+<td><code>role</code>, <code>permission</code>, <code>tenant_id</code></td>
+</tr>
+<tr>
+<td>Session</td>
+<td>How the server remembers login state</td>
+<td><code>PHPSESSID</code>, <code>JSESSIONID</code></td>
+</tr>
+<tr>
+<td>Token</td>
+<td>How the client carries state</td>
+<td>JWT access token</td>
+</tr>
+</tbody>
+</table></div>
+<p>HTTP is stateless by default. After a successful login, the server and client maintain login state using a session ID or token. Login security therefore extends beyond password comparison to session issuance, expiration and invalidation.</p>
+<blockquote>
+<p>Sections 4–7 are omitted.</p>
+</blockquote>
+<h2 id="part3">8. Impact</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Vulnerability</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Login SQL injection</td>
+<td>Authentication bypass and user database disclosure</td>
+</tr>
+<tr>
+<td>Account enumeration</td>
+<td>Exposure of valid accounts and increased password spraying risk</td>
+</tr>
+<tr>
+<td>Weak password hashing</td>
+<td>Large-scale account compromise following database disclosure</td>
+</tr>
+<tr>
+<td>Session fixation or reuse</td>
+<td>Loss of control over an authenticated session</td>
+</tr>
+<tr>
+<td>Missing JWT signature verification</td>
+<td>Privilege escalation and access to administrative functions</td>
+</tr>
+<tr>
+<td>Failure to invalidate on logout</td>
+<td>Prolonged misuse after a token or session is stolen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="part4">9. Remediation</h2>
+<ul>
+<li>Use prepared statements for every login query.</li>
+<li>Store passwords using a password hashing API such as bcrypt or Argon2.</li>
+<li>Make error messages and response times as similar as possible for existing and nonexistent accounts.</li>
+<li>Limit failed login attempts, rate-limit by IP and account, and use MFA.</li>
+<li>Regenerate the session ID at login and invalidate the session at logout.</li>
+<li>Set <code>HttpOnly</code>, <code>Secure</code> and <code>SameSite</code> on cookies.</li>
+<li>Set a fixed JWT algorithm on the server and always verify the signature and expiration.</li>
+<li>Do not trust client-provided <code>role</code>, <code>is_admin</code> or <code>user_id</code> values for authorization.</li>
+</ul>
+</main><nav class="neighbors"><a href="xss-report-sample.html"><small>← Previous</small>Vulnerability analysis report — Cross-site scripting (XSS)</a><a href="multi-llm-mcp-workbench.html"><small>Next →</small>Configuring a multi-LLM MCP analysis workbench</a></nav></div></body></html>

@@ -1,11 +1,94 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SQL injection · Report sample · Munsik Kang</title><link rel="stylesheet" href="../styles.css"><link rel="icon" href="../assets/favicon.svg"></head>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Vulnerability analysis report — SQL injection · Munsik Kang</title><link href="../styles.css" rel="stylesheet"/><link href="../assets/favicon.svg" rel="icon"/></head>
 <body><div class="reader"><div class="reader-head"><a href="../">Munsik Kang / Portfolio</a><a href="../#reports">All 42 entries ↗</a></div>
 <details class="directory"><summary>Browse the library · 42</summary>
-<input type="search" aria-label="Filter titles" placeholder="Find a title…"><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop · Team project</a><a href="sql-injection-report-sample.html">SQL injection · Report sample</a><a href="xss-report-sample.html">Cross-site scripting · Report sample</a><a href="auth-login-logic-analysis.html">Login logic · Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">A multi-model MCP workspace</a><a href="qwen-python-runtime.html">Qwen · A shared Python launcher</a><a href="claude-local-orchestration.html">Claude Hub and local language models</a><a href="ai-execution-evidence.html">Execution status and evidence</a><a href="ai-role-orchestration-design.html">AI roles and human review</a><a href="ai-quant-orchestrator-design.html">Quantitative research · Architecture study</a><a href="README.html">Munsik Kang · Portfolio guide</a><a href="SECURITY.html">Publication policy</a><a href="field-cheatsheet.html">Field notes · Recording observations</a><a href="gdb-pwndbg.html">GDB and pwndbg · Debugging vocabulary</a><a href="ida-shortcuts.html">IDA Free · Reading binary analysis notes</a><a href="nmap-commands.html">Nmap · Inventory terminology</a><a href="pwn-checklist.html">Memory safety · Study checklist</a><a href="web-pentest-checklist.html">Web security · Review principles</a><a href="web-pentest-commands.html">Web tools · Reading an HTTP record</a><a href="ai-mcp-bughunting-workflow.html">AI and MCP · Workflow records</a><a href="b-track-learning-map.html">Track B · Learning map</a><a href="bof01-writeup.html">BOF01 · Stack memory fundamentals</a><a href="bof11-ida-gdb-writeup.html">BOF11 · Static and runtime evidence</a><a href="cve-2021-41773-path-traversal.html">Apache HTTP Server · CVE-2021-41773</a><a href="dreamhack-dream-casino.html">DreamHack · Dream Casino</a><a href="dreamhack-xss-writeup.html">DreamHack · Browser security series</a><a href="htb-blue-writeup.html">TryHackMe · Blue</a><a href="htb-forest-writeup.html">Hack The Box · Forest</a><a href="htb-search-writeup.html">Hack The Box · Search</a><a href="htb-spookifier-ssti.html">Hack The Box · Spookifier</a><a href="kisa-training-certificates.html">KISA Academy · Four courses, 252 hours</a><a href="mobile-hacking-writeup.html">Android · UnCrackable and AndroGoat</a><a href="nessus-ids-practice.html">Nessus and intrusion detection</a><a href="recon-ad-attack-path.html">Active Directory · Trust relationships</a><a href="reversing-solver-writeup.html">Reverse engineering · Python models</a><a href="system-hacking-writeup.html">BOF02 · Buffer boundaries</a><a href="thm-cod-caper-writeup.html">TryHackMe · The Cod Caper</a><a href="thm-ice-windows-privesc.html">TryHackMe · ICE</a><a href="thm-linux-privesc-review.html">TryHackMe · Linux permissions review</a><a href="web-fuzzing-xss-review-notes.html">Web review · Input, rendering and access</a><a href="windows-lpe-topic1.html">Windows security · The privilege model</a></div></details>
+<input aria-label="Filter titles" placeholder="Find a title…" type="search"/><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop team project and use of AI tools</a><a href="sql-injection-report-sample.html">Vulnerability analysis report — SQL injection</a><a href="xss-report-sample.html">Vulnerability analysis report — Cross-site scripting (XSS)</a><a href="auth-login-logic-analysis.html">Authentication and login logic analysis — Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">Configuring a multi-LLM MCP analysis workbench</a><a href="qwen-python-runtime.html">Qwen Python launcher and shared runtime settings</a><a href="claude-local-orchestration.html">Claude Hub and local LLM configuration for security analysis</a><a href="ai-execution-evidence.html">AI tool execution status and evidence management</a><a href="ai-role-orchestration-design.html">Designing AI roles and the review process</a><a href="ai-quant-orchestrator-design.html">Designing an AI quantitative research orchestrator</a><a href="README.html">Munsik Kang · Security portfolio</a><a href="SECURITY.html">Security and publication policy</a><a href="field-cheatsheet.html">Practical reference sheet</a><a href="gdb-pwndbg.html">GDB / pwndbg</a><a href="ida-shortcuts.html">IDA Free / Binary analysis</a><a href="nmap-commands.html">Nmap commands</a><a href="pwn-checklist.html">Pwn checklist</a><a href="web-pentest-checklist.html">Web penetration testing checklist</a><a href="web-pentest-commands.html">Web penetration testing commands</a><a href="ai-mcp-bughunting-workflow.html">AI/MCP-based bug hunting workflow</a><a href="b-track-learning-map.html">Security learning map and related documents</a><a href="bof01-writeup.html">BOF01 write-up — Basic stack buffer overflow</a><a href="bof11-ida-gdb-writeup.html">BOF11 write-up — Analysis with IDA and GDB</a><a href="cve-2021-41773-path-traversal.html">CVE-2021-41773 — Apache path traversal analysis</a><a href="dreamhack-dream-casino.html">DreamHack write-up — Dream Casino (MT19937 random number prediction)</a><a href="dreamhack-xss-writeup.html">DreamHack write-up — XSS series</a><a href="htb-blue-writeup.html">THM Blue write-up — EternalBlue / MS17-010</a><a href="htb-forest-writeup.html">Hack The Box write-up — Forest</a><a href="htb-search-writeup.html">Hack The Box write-up — Search</a><a href="htb-spookifier-ssti.html">HTB Spookifier write-up — SSTI (Mako template)</a><a href="kisa-training-certificates.html">KISA Academy training record</a><a href="mobile-hacking-writeup.html">Mobile application security analysis report — jadx-gui and Frida</a><a href="nessus-ids-practice.html">Nessus and IDS lab results</a><a href="recon-ad-attack-path.html">Reconnaissance and Active Directory attack paths</a><a href="reversing-solver-writeup.html">Reverse engineering solver — IDA analysis and Python reimplementation</a><a href="system-hacking-writeup.html">Systems security write-up — BOF02 (stack buffer overflow)</a><a href="thm-cod-caper-writeup.html">THM The Cod Caper analysis — SQL injection, SSH and a local binary</a><a href="thm-ice-windows-privesc.html">THM ICE write-up — Windows follow-up analysis and privilege escalation</a><a href="thm-linux-privesc-review.html">THM Linux privilege escalation review notes</a><a href="web-fuzzing-xss-review-notes.html">Web fuzzing, XSS and IDOR review notes</a><a href="windows-lpe-topic1.html">Windows LPE Topic 1 — The permissions model</a></div></details>
 <script>const search=document.querySelector('input');search.oninput=()=>{for(const a of document.querySelectorAll('.directory a'))a.hidden=!a.textContent.toLowerCase().includes(search.value.toLowerCase().trim())}</script>
-<main><p class="eyebrow">Lab summary · 03 / 42</p><h1>SQL injection · Report sample</h1><p class="standfirst">A training report about keeping user input separate from database instructions.</p>
-<nav class="toc"><a href="#part0">Reporting focus</a><a href="#part2">Engineering takeaway</a></nav><h2 id="part0">Reporting focus</h2><p>The report connects the application’s handling of an input with the behavior visible to a user. A database error alone leaves uncertainty about the affected data and the impact.</p><h2 id="part2">Engineering takeaway</h2><p>Parameterized queries keep values separate from SQL structure. A useful remediation record also explains how the application handles errors and what normal behavior should remain after a change.</p>
-<p class="edition">English adaptation · Study summary. Operational steps and command lists are omitted.</p>
-</main><nav class="neighbors"><a href="juice-shop-team-project.html"><small>← Previous</small>OWASP Juice Shop · Team project</a><a href="xss-report-sample.html"><small>Next →</small>Cross-site scripting · Report sample</a></nav></div></body></html>
+<main><p class="eyebrow">Translated excerpt · 03 / 42</p><h1>Vulnerability analysis report — SQL injection</h1><aside class="notice">Selected passages translated from the Korean original. Operational material is omitted. Section numbers follow the original. Lab screenshots are excluded.</aside><nav class="toc"><a href="#part0">1. Overview</a><a href="#part1">2. Target and environment</a><a href="#part2">7. Impact</a><a href="#part3">8. Remediation</a></nav>
+<h2 id="part0">1. Overview</h2>
+<p>I analyzed the login and post retrieval functions of the web application for possible SQL injection. The login review focused on the possibility of bypassing authentication. The post retrieval review focused on possible database information disclosure through error-based SQL injection.</p>
+<p>I reorganized the SQL injection analysis routine I used repeatedly in OWASP Juice Shop, The Cod Caper and PHP/MySQL labs into a report for this portfolio.</p>
+<h2 id="part1">2. Target and environment</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Target</td>
+<td>Training web application</td>
+</tr>
+<tr>
+<td>Main features</td>
+<td>Login, post retrieval and view count updates</td>
+</tr>
+<tr>
+<td>Vulnerability types</td>
+<td>Login bypass SQL injection and error-based SQL injection</td>
+</tr>
+<tr>
+<td>DBMS</td>
+<td>MySQL-based training environment</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Operational details and screenshots from sections 2–6 are omitted.</p>
+</blockquote>
+<h2 id="part2">7. Impact</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Authentication</td>
+<td>Possible login as an administrator or ordinary user without a password</td>
+</tr>
+<tr>
+<td>Confidentiality</td>
+<td>Potential disclosure of user accounts, password hashes, personal information and post data</td>
+</tr>
+<tr>
+<td>Integrity</td>
+<td>Data may be modified or deleted under certain conditions</td>
+</tr>
+<tr>
+<td>Availability</td>
+<td>Resource-intensive queries or data corruption may interrupt service</td>
+</tr>
+<tr>
+<td>Risk</td>
+<td>May warrant a Critical rating if remotely exploitable without authentication</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="part3">8. Remediation</h2>
+<h3>8.1 Use prepared statements</h3>
+<pre><code class="language-php">$stmt = $pdo-&gt;prepare(
+    'SELECT * FROM users WHERE username = ? AND password_hash = ?'
+);
+$stmt-&gt;execute([$username, $passwordHash]);
+</code></pre>
+<p>Bind numeric parameters as well, instead of concatenating strings.</p>
+<pre><code class="language-php">$stmt = $pdo-&gt;prepare('SELECT * FROM posts WHERE id = ?');
+$stmt-&gt;execute([(int) $id]);
+</code></pre>
+<h3>8.2 Hide error messages</h3>
+<pre><code class="language-ini">display_errors = Off
+log_errors = On
+</code></pre>
+<p>Keep database errors in server logs and return a generic error message to the user. Hiding errors does not resolve the underlying cause, so use prepared statements as well.</p>
+<h3>8.3 Improve password storage</h3>
+<pre><code class="language-php">$hash = password_hash($password, PASSWORD_DEFAULT);
+password_verify($inputPassword, $hash);
+</code></pre>
+<p>SQL injection in the login function may expose password hashes. Passwords therefore need secure storage with one-way hashing and a salt.</p>
+</main><nav class="neighbors"><a href="juice-shop-team-project.html"><small>← Previous</small>OWASP Juice Shop team project and use of AI tools</a><a href="xss-report-sample.html"><small>Next →</small>Vulnerability analysis report — Cross-site scripting (XSS)</a></nav></div></body></html>

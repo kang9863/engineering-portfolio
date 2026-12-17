@@ -1,11 +1,245 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Munsik Kang · Portfolio guide · Munsik Kang</title><link rel="stylesheet" href="../styles.css"><link rel="icon" href="../assets/favicon.svg"></head>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Munsik Kang · Security portfolio · Munsik Kang</title><link href="../styles.css" rel="stylesheet"/><link href="../assets/favicon.svg" rel="icon"/></head>
 <body><div class="reader"><div class="reader-head"><a href="../">Munsik Kang / Portfolio</a><a href="../#reports">All 42 entries ↗</a></div>
 <details class="directory"><summary>Browse the library · 42</summary>
-<input type="search" aria-label="Filter titles" placeholder="Find a title…"><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop · Team project</a><a href="sql-injection-report-sample.html">SQL injection · Report sample</a><a href="xss-report-sample.html">Cross-site scripting · Report sample</a><a href="auth-login-logic-analysis.html">Login logic · Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">A multi-model MCP workspace</a><a href="qwen-python-runtime.html">Qwen · A shared Python launcher</a><a href="claude-local-orchestration.html">Claude Hub and local language models</a><a href="ai-execution-evidence.html">Execution status and evidence</a><a href="ai-role-orchestration-design.html">AI roles and human review</a><a href="ai-quant-orchestrator-design.html">Quantitative research · Architecture study</a><a href="README.html">Munsik Kang · Portfolio guide</a><a href="SECURITY.html">Publication policy</a><a href="field-cheatsheet.html">Field notes · Recording observations</a><a href="gdb-pwndbg.html">GDB and pwndbg · Debugging vocabulary</a><a href="ida-shortcuts.html">IDA Free · Reading binary analysis notes</a><a href="nmap-commands.html">Nmap · Inventory terminology</a><a href="pwn-checklist.html">Memory safety · Study checklist</a><a href="web-pentest-checklist.html">Web security · Review principles</a><a href="web-pentest-commands.html">Web tools · Reading an HTTP record</a><a href="ai-mcp-bughunting-workflow.html">AI and MCP · Workflow records</a><a href="b-track-learning-map.html">Track B · Learning map</a><a href="bof01-writeup.html">BOF01 · Stack memory fundamentals</a><a href="bof11-ida-gdb-writeup.html">BOF11 · Static and runtime evidence</a><a href="cve-2021-41773-path-traversal.html">Apache HTTP Server · CVE-2021-41773</a><a href="dreamhack-dream-casino.html">DreamHack · Dream Casino</a><a href="dreamhack-xss-writeup.html">DreamHack · Browser security series</a><a href="htb-blue-writeup.html">TryHackMe · Blue</a><a href="htb-forest-writeup.html">Hack The Box · Forest</a><a href="htb-search-writeup.html">Hack The Box · Search</a><a href="htb-spookifier-ssti.html">Hack The Box · Spookifier</a><a href="kisa-training-certificates.html">KISA Academy · Four courses, 252 hours</a><a href="mobile-hacking-writeup.html">Android · UnCrackable and AndroGoat</a><a href="nessus-ids-practice.html">Nessus and intrusion detection</a><a href="recon-ad-attack-path.html">Active Directory · Trust relationships</a><a href="reversing-solver-writeup.html">Reverse engineering · Python models</a><a href="system-hacking-writeup.html">BOF02 · Buffer boundaries</a><a href="thm-cod-caper-writeup.html">TryHackMe · The Cod Caper</a><a href="thm-ice-windows-privesc.html">TryHackMe · ICE</a><a href="thm-linux-privesc-review.html">TryHackMe · Linux permissions review</a><a href="web-fuzzing-xss-review-notes.html">Web review · Input, rendering and access</a><a href="windows-lpe-topic1.html">Windows security · The privilege model</a></div></details>
+<input aria-label="Filter titles" placeholder="Find a title…" type="search"/><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop team project and use of AI tools</a><a href="sql-injection-report-sample.html">Vulnerability analysis report — SQL injection</a><a href="xss-report-sample.html">Vulnerability analysis report — Cross-site scripting (XSS)</a><a href="auth-login-logic-analysis.html">Authentication and login logic analysis — Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">Configuring a multi-LLM MCP analysis workbench</a><a href="qwen-python-runtime.html">Qwen Python launcher and shared runtime settings</a><a href="claude-local-orchestration.html">Claude Hub and local LLM configuration for security analysis</a><a href="ai-execution-evidence.html">AI tool execution status and evidence management</a><a href="ai-role-orchestration-design.html">Designing AI roles and the review process</a><a href="ai-quant-orchestrator-design.html">Designing an AI quantitative research orchestrator</a><a href="README.html">Munsik Kang · Security portfolio</a><a href="SECURITY.html">Security and publication policy</a><a href="field-cheatsheet.html">Practical reference sheet</a><a href="gdb-pwndbg.html">GDB / pwndbg</a><a href="ida-shortcuts.html">IDA Free / Binary analysis</a><a href="nmap-commands.html">Nmap commands</a><a href="pwn-checklist.html">Pwn checklist</a><a href="web-pentest-checklist.html">Web penetration testing checklist</a><a href="web-pentest-commands.html">Web penetration testing commands</a><a href="ai-mcp-bughunting-workflow.html">AI/MCP-based bug hunting workflow</a><a href="b-track-learning-map.html">Security learning map and related documents</a><a href="bof01-writeup.html">BOF01 write-up — Basic stack buffer overflow</a><a href="bof11-ida-gdb-writeup.html">BOF11 write-up — Analysis with IDA and GDB</a><a href="cve-2021-41773-path-traversal.html">CVE-2021-41773 — Apache path traversal analysis</a><a href="dreamhack-dream-casino.html">DreamHack write-up — Dream Casino (MT19937 random number prediction)</a><a href="dreamhack-xss-writeup.html">DreamHack write-up — XSS series</a><a href="htb-blue-writeup.html">THM Blue write-up — EternalBlue / MS17-010</a><a href="htb-forest-writeup.html">Hack The Box write-up — Forest</a><a href="htb-search-writeup.html">Hack The Box write-up — Search</a><a href="htb-spookifier-ssti.html">HTB Spookifier write-up — SSTI (Mako template)</a><a href="kisa-training-certificates.html">KISA Academy training record</a><a href="mobile-hacking-writeup.html">Mobile application security analysis report — jadx-gui and Frida</a><a href="nessus-ids-practice.html">Nessus and IDS lab results</a><a href="recon-ad-attack-path.html">Reconnaissance and Active Directory attack paths</a><a href="reversing-solver-writeup.html">Reverse engineering solver — IDA analysis and Python reimplementation</a><a href="system-hacking-writeup.html">Systems security write-up — BOF02 (stack buffer overflow)</a><a href="thm-cod-caper-writeup.html">THM The Cod Caper analysis — SQL injection, SSH and a local binary</a><a href="thm-ice-windows-privesc.html">THM ICE write-up — Windows follow-up analysis and privilege escalation</a><a href="thm-linux-privesc-review.html">THM Linux privilege escalation review notes</a><a href="web-fuzzing-xss-review-notes.html">Web fuzzing, XSS and IDOR review notes</a><a href="windows-lpe-topic1.html">Windows LPE Topic 1 — The permissions model</a></div></details>
 <script>const search=document.querySelector('input');search.oninput=()=>{for(const a of document.querySelectorAll('.directory a'))a.hidden=!a.textContent.toLowerCase().includes(search.value.toLowerCase().trim())}</script>
-<main><p class="eyebrow">Guide · 12 / 42</p><h1>Munsik Kang · Portfolio guide</h1><p class="standfirst">A map of my Python work, AI design notes and security education.</p>
-<nav class="toc"><a href="#part0">Where to start</a><a href="#part2">Reading the collection</a></nav><h2 id="part0">Where to start</h2><p>Explore the six HAUNT views for an interactive introduction. The Python example includes a runnable usage report with tests for month boundaries, missing data and invalid input. The AI section separates configuration records from proposed architectures.</p><h2 id="part2">Reading the collection</h2><p>The library indexes 33 reports and project records, seven references and two guides. English lab summaries focus on learning outcomes and responsible documentation. The education section lists four KISA Academy courses.</p>
-<h2>Reading paths</h2><p>For software engineering, start with the terminal application and Python launcher. For AI system design, compare the execution records with the proposed role model. For education, the course record explains where the lab work fits.</p><nav class="toc"><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="qwen-python-runtime.html">Qwen · A shared Python launcher</a><a href="ai-execution-evidence.html">Execution status and evidence</a><a href="ai-role-orchestration-design.html">AI roles and human review</a><a href="kisa-training-certificates.html">KISA Academy · Four courses, 252 hours</a></nav><p class="edition">English adaptation · Based on the Korean portfolio record.</p>
-</main><nav class="neighbors"><a href="ai-quant-orchestrator-design.html"><small>← Previous</small>Quantitative research · Architecture study</a><a href="SECURITY.html"><small>Next →</small>Publication policy</a></nav></div></body></html>
+<main><p class="eyebrow">Full translation · 12 / 42</p><h1>Munsik Kang · Security portfolio</h1><nav class="toc"><a href="#part0">HAUNT · AI Bug Bounty Orchestrator</a><a href="#part1">Learning and development records</a><a href="#part2">Report index</a><a href="#part3">Cheat sheets</a><a href="#part4">AI tools and project records</a><a href="#part5">Structure</a></nav>
+<p><a href="../">View the portfolio</a> · <a href="../#reports">Search all resources</a> · <a href="SECURITY.html">Publication policy</a></p>
+<p>I’m Munsik Kang, a student of web and mobile security. I’ve collected my security analysis reports, AI tool configurations and personal projects here.</p>
+<h2 id="part0">HAUNT · AI Bug Bounty Orchestrator</h2>
+<p>This is a personal project built with Python and Textual. From a terminal, I can follow AI agent activity and work in progress while managing the review status of findings and the reports that go with them.</p>
+<p><a href="haunt-dashboard.html"><img alt="HAUNT agents, progress, review and reports" src="../assets/haunt/orchestration.svg"/></a></p>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Views</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dashboard · Pipeline</td>
+<td>Run summary, stage progress, tokens and budget</td>
+</tr>
+<tr>
+<td>Findings · Targets</td>
+<td>Findings and severity, registered targets and program scope</td>
+</tr>
+<tr>
+<td>Report · Decepticon</td>
+<td>Report preview, AI agent status and activity records</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="haunt-dashboard.html">Project structure</a> · <a href="../#haunt-views">Try all six tabs</a> · <a href="../?snapshot=wide">Wide window</a> · <a href="../?snapshot=split">Split window</a></p>
+<h2 id="part1">Learning and development records</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Where to read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web and mobile security</td>
+<td><a href="sql-injection-report-sample.html">Sample web report</a> · <a href="mobile-hacking-writeup.html">Mobile analysis record</a></td>
+</tr>
+<tr>
+<td>Using AI tools</td>
+<td><a href="ai-execution-evidence.html">Execution status and evidence</a> · <a href="ai-role-orchestration-design.html">Roles and review</a></td>
+</tr>
+<tr>
+<td>Python runtime</td>
+<td><a href="qwen-python-runtime.html">Shared runtime settings</a></td>
+</tr>
+<tr>
+<td>Education</td>
+<td><a href="kisa-training-certificates.html">Four KISA Academy courses, 252 hours</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The training exercises, CTFs and personal development records here are limited to material suitable for publication. I do not upload real service identifiers, credentials or original certificates.</p>
+<h2 id="part2">Report index</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Report</th>
+<th>Main topics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="auth-login-logic-analysis.html">Authentication and login logic</a></td>
+<td>Identification, authentication, hashes, salts, sessions, JWTs</td>
+</tr>
+<tr>
+<td><a href="sql-injection-report-sample.html">SQL injection</a></td>
+<td>Login bypass, error-based SQL injection, supplementary verification with sqlmap</td>
+</tr>
+<tr>
+<td><a href="cve-2021-41773-path-traversal.html">CVE-2021-41773</a></td>
+<td>Apache path traversal and URL path handling</td>
+</tr>
+<tr>
+<td><a href="recon-ad-attack-path.html">Reconnaissance and AD attack paths</a></td>
+<td>Nmap, SMB, LDAP, Kerberos, BloodHound</td>
+</tr>
+<tr>
+<td><a href="system-hacking-writeup.html">BOF02 ret2libc</a></td>
+<td>Stack buffer overflow, libc disclosure, ret2libc</td>
+</tr>
+<tr>
+<td><a href="bof01-writeup.html">BOF01</a></td>
+<td>Offset calculation, RET overwrite, ret2win fundamentals</td>
+</tr>
+<tr>
+<td><a href="bof11-ida-gdb-writeup.html">BOF11</a></td>
+<td>Static analysis in IDA and offset verification in GDB</td>
+</tr>
+<tr>
+<td><a href="thm-cod-caper-writeup.html">THM The Cod Caper</a></td>
+<td>SQL injection, SSH keys, BOF, John</td>
+</tr>
+<tr>
+<td><a href="xss-report-sample.html">XSS</a></td>
+<td>Reflected, stored and DOM XSS</td>
+</tr>
+<tr>
+<td><a href="htb-blue-writeup.html">THM Blue</a></td>
+<td>MS17-010, EternalBlue, SYSTEM</td>
+</tr>
+<tr>
+<td><a href="thm-ice-windows-privesc.html">THM ICE</a></td>
+<td>UAC bypass, migration, kiwi, credential dumping</td>
+</tr>
+<tr>
+<td><a href="htb-forest-writeup.html">HTB Forest</a></td>
+<td>AS-REP roasting, WriteDACL, DCSync</td>
+</tr>
+<tr>
+<td><a href="dreamhack-xss-writeup.html">DreamHack XSS</a></td>
+<td>xss-1/2, filter bypass, CSRF, admin bot</td>
+</tr>
+<tr>
+<td><a href="htb-spookifier-ssti.html">HTB Spookifier</a></td>
+<td>Flask/Mako SSTI, template expression execution</td>
+</tr>
+<tr>
+<td><a href="htb-search-writeup.html">HTB Search</a></td>
+<td>Kerberoasting, password spraying, PFX/PSWA, gMSA</td>
+</tr>
+<tr>
+<td><a href="dreamhack-dream-casino.html">DreamHack Dream Casino</a></td>
+<td>MT19937 random number prediction</td>
+</tr>
+<tr>
+<td><a href="reversing-solver-writeup.html">Reverse engineering solver</a></td>
+<td>IDA, XOR, S-box, Python solver</td>
+</tr>
+<tr>
+<td><a href="mobile-hacking-writeup.html">Mobile app security</a></td>
+<td>jadx-gui, Frida, UnCrackable, AndroGoat</td>
+</tr>
+<tr>
+<td><a href="nessus-ids-practice.html">Nessus / IDS</a></td>
+<td>Nessus, Snort, Suricata, YARA, Sigma</td>
+</tr>
+<tr>
+<td><a href="windows-lpe-topic1.html">Windows LPE</a></td>
+<td>Access tokens, integrity levels, UAC, service permissions</td>
+</tr>
+<tr>
+<td><a href="thm-linux-privesc-review.html">THM Linux privilege escalation review</a></td>
+<td>Bounty Hacker, LazyAdmin, RootMe</td>
+</tr>
+<tr>
+<td><a href="web-fuzzing-xss-review-notes.html">Web fuzzing, XSS and IDOR review</a></td>
+<td>ffuf, gobuster, vHosts, XSS reproduction, IDOR</td>
+</tr>
+<tr>
+<td><a href="ai-mcp-bughunting-workflow.html">AI/MCP workflow</a></td>
+<td>HexStrike, MCP, Codex/Cursor, OSINT self-audit</td>
+</tr>
+<tr>
+<td><a href="b-track-learning-map.html">Track B learning map</a></td>
+<td>How the learning areas connect to the portfolio</td>
+</tr>
+<tr>
+<td><a href="kisa-training-certificates.html">KISA training record</a></td>
+<td>Courses completed at KISA Academy</td>
+</tr>
+<tr>
+<td><a href="SECURITY.html">Lab scope and security principles</a></td>
+<td>Publication boundaries, masking and ethics</td>
+</tr>
+</tbody>
+</table></div>
+<hr/>
+<h2 id="part3">Cheat sheets</h2>
+<ul>
+<li><a href="field-cheatsheet.html">Practical reference sheet</a></li>
+<li><a href="web-pentest-checklist.html">Web Penetration Testing Checklist</a></li>
+<li><a href="web-pentest-commands.html">Web Penetration Testing Commands</a></li>
+<li><a href="nmap-commands.html">Nmap Commands</a></li>
+<li><a href="pwn-checklist.html">Pwn Checklist</a></li>
+<li><a href="gdb-pwndbg.html">GDB / pwndbg</a></li>
+<li><a href="ida-shortcuts.html">IDA Free / Binary analysis</a></li>
+</ul>
+<hr/>
+<h2 id="part4">AI tools and project records</h2>
+<ul>
+<li><a href="juice-shop-team-project.html">OWASP Juice Shop team project and AI tools</a></li>
+<li><a href="multi-llm-mcp-workbench.html">Multi-LLM MCP analysis workbench</a></li>
+<li><a href="qwen-python-runtime.html">Qwen Python launcher and shared runtime settings</a></li>
+<li><a href="claude-local-orchestration.html">Claude Hub and local LLM configuration for security analysis</a></li>
+<li><a href="ai-execution-evidence.html">AI tool execution status and evidence management</a></li>
+<li><a href="ai-role-orchestration-design.html">AI roles and review process design</a></li>
+<li><a href="ai-quant-orchestrator-design.html">AI quantitative research orchestrator design</a></li>
+</ul>
+<h2 id="part5">Structure</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>Main portfolio page</td>
+</tr>
+<tr>
+<td><code>viewer.html</code></td>
+<td>Markdown document viewer</td>
+</tr>
+<tr>
+<td><code>catalog.json</code></td>
+<td>Document titles, categories and search metadata</td>
+</tr>
+<tr>
+<td><code>content/</code></td>
+<td>HTML body documents and table-of-contents input for the viewer</td>
+</tr>
+<tr>
+<td><code>reports/</code></td>
+<td>Reports, development journals and problem-solving records</td>
+</tr>
+<tr>
+<td><code>cheatsheets/</code></td>
+<td>Commands and checklists used in practice</td>
+</tr>
+<tr>
+<td><code>assets/</code></td>
+<td>Report images and sample screens</td>
+</tr>
+<tr>
+<td><code>SECURITY.md</code></td>
+<td>Lab scope and ethical standards</td>
+</tr>
+</tbody>
+</table></div>
+<aside class="notice">The paths above describe the original Korean repository. This English edition uses standalone HTML pages.</aside></main><nav class="neighbors"><a href="ai-quant-orchestrator-design.html"><small>← Previous</small>Designing an AI quantitative research orchestrator</a><a href="SECURITY.html"><small>Next →</small>Security and publication policy</a></nav></div></body></html>

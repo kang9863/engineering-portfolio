@@ -244,3 +244,22 @@ html:has(.preview[open]) {overflow:hidden}
 .directory div{max-height:38vh;overflow:auto}
 .directory a:not([hidden]){display:block;padding:9px;border-bottom:1px solid var(--line)}
 @media print{.directory,.neighbors,.reader-head,.toc{display:none}body,.reader p{color:black!important;background:white}}
+.reader main p,.reader main ul,.reader main ol{margin:1em 0}
+.reader main h3{margin-top:1.7em;font-size:1.2rem}
+.reader main li{margin:.4em 0;line-height:1.65}
+.reader main li,.reader main table{font-size:1rem;color:#d1dfd6}
+.reader main img{width:100%;height:auto;display:block;border-radius:12px;background:#101820;cursor:zoom-in}
+.reader blockquote,.reader .notice{margin:1.4em 0;padding:14px 20px;border-left:3px solid var(--amber);background:var(--panel);color:#e3d7bb}
+.reader blockquote p{margin:0!important}
+.table-scroll{max-width:100%;overflow-x:auto;margin:22px 0;border:1px solid var(--line);border-radius:10px}
+.table-scroll table{width:100%;border-collapse:collapse;text-align:left;line-height:1.5}
+.table-scroll td,.table-scroll th{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line);min-width:9rem}
+.table-scroll th{background:var(--panel2);color:var(--green)}
+.table-scroll tr:nth-child(even){background:var(--panel)}
+.reader pre{line-height:1.6;font-size:14px;border-radius:10px}
+.reader :not(pre)>code{overflow-wrap:anywhere;color:#a9d9ff}
+.reader hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.reader .toc{row-gap:6px}
+.reader .toc a{overflow-wrap:anywhere}
+.reader .neighbors a{overflow-wrap:anywhere}
+@media(max-width:560px){.reader main ul{padding-left:1.25em}.table-scroll td,.table-scroll th{padding:10px;font-size:14px;min-width:7rem}.reader main h1{font-size:30px}}

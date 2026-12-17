@@ -1,11 +1,234 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Track B · Learning map · Munsik Kang</title><link rel="stylesheet" href="../styles.css"><link rel="icon" href="../assets/favicon.svg"></head>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Security learning map and related documents · Munsik Kang</title><link href="../styles.css" rel="stylesheet"/><link href="../assets/favicon.svg" rel="icon"/></head>
 <body><div class="reader"><div class="reader-head"><a href="../">Munsik Kang / Portfolio</a><a href="../#reports">All 42 entries ↗</a></div>
 <details class="directory"><summary>Browse the library · 42</summary>
-<input type="search" aria-label="Filter titles" placeholder="Find a title…"><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop · Team project</a><a href="sql-injection-report-sample.html">SQL injection · Report sample</a><a href="xss-report-sample.html">Cross-site scripting · Report sample</a><a href="auth-login-logic-analysis.html">Login logic · Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">A multi-model MCP workspace</a><a href="qwen-python-runtime.html">Qwen · A shared Python launcher</a><a href="claude-local-orchestration.html">Claude Hub and local language models</a><a href="ai-execution-evidence.html">Execution status and evidence</a><a href="ai-role-orchestration-design.html">AI roles and human review</a><a href="ai-quant-orchestrator-design.html">Quantitative research · Architecture study</a><a href="README.html">Munsik Kang · Portfolio guide</a><a href="SECURITY.html">Publication policy</a><a href="field-cheatsheet.html">Field notes · Recording observations</a><a href="gdb-pwndbg.html">GDB and pwndbg · Debugging vocabulary</a><a href="ida-shortcuts.html">IDA Free · Reading binary analysis notes</a><a href="nmap-commands.html">Nmap · Inventory terminology</a><a href="pwn-checklist.html">Memory safety · Study checklist</a><a href="web-pentest-checklist.html">Web security · Review principles</a><a href="web-pentest-commands.html">Web tools · Reading an HTTP record</a><a href="ai-mcp-bughunting-workflow.html">AI and MCP · Workflow records</a><a href="b-track-learning-map.html">Track B · Learning map</a><a href="bof01-writeup.html">BOF01 · Stack memory fundamentals</a><a href="bof11-ida-gdb-writeup.html">BOF11 · Static and runtime evidence</a><a href="cve-2021-41773-path-traversal.html">Apache HTTP Server · CVE-2021-41773</a><a href="dreamhack-dream-casino.html">DreamHack · Dream Casino</a><a href="dreamhack-xss-writeup.html">DreamHack · Browser security series</a><a href="htb-blue-writeup.html">TryHackMe · Blue</a><a href="htb-forest-writeup.html">Hack The Box · Forest</a><a href="htb-search-writeup.html">Hack The Box · Search</a><a href="htb-spookifier-ssti.html">Hack The Box · Spookifier</a><a href="kisa-training-certificates.html">KISA Academy · Four courses, 252 hours</a><a href="mobile-hacking-writeup.html">Android · UnCrackable and AndroGoat</a><a href="nessus-ids-practice.html">Nessus and intrusion detection</a><a href="recon-ad-attack-path.html">Active Directory · Trust relationships</a><a href="reversing-solver-writeup.html">Reverse engineering · Python models</a><a href="system-hacking-writeup.html">BOF02 · Buffer boundaries</a><a href="thm-cod-caper-writeup.html">TryHackMe · The Cod Caper</a><a href="thm-ice-windows-privesc.html">TryHackMe · ICE</a><a href="thm-linux-privesc-review.html">TryHackMe · Linux permissions review</a><a href="web-fuzzing-xss-review-notes.html">Web review · Input, rendering and access</a><a href="windows-lpe-topic1.html">Windows security · The privilege model</a></div></details>
+<input aria-label="Filter titles" placeholder="Find a title…" type="search"/><div><a href="haunt-dashboard.html">HAUNT · AI Bug Bounty Orchestrator</a><a href="juice-shop-team-project.html">OWASP Juice Shop team project and use of AI tools</a><a href="sql-injection-report-sample.html">Vulnerability analysis report — SQL injection</a><a href="xss-report-sample.html">Vulnerability analysis report — Cross-site scripting (XSS)</a><a href="auth-login-logic-analysis.html">Authentication and login logic analysis — Five implementation patterns</a><a href="multi-llm-mcp-workbench.html">Configuring a multi-LLM MCP analysis workbench</a><a href="qwen-python-runtime.html">Qwen Python launcher and shared runtime settings</a><a href="claude-local-orchestration.html">Claude Hub and local LLM configuration for security analysis</a><a href="ai-execution-evidence.html">AI tool execution status and evidence management</a><a href="ai-role-orchestration-design.html">Designing AI roles and the review process</a><a href="ai-quant-orchestrator-design.html">Designing an AI quantitative research orchestrator</a><a href="README.html">Munsik Kang · Security portfolio</a><a href="SECURITY.html">Security and publication policy</a><a href="field-cheatsheet.html">Practical reference sheet</a><a href="gdb-pwndbg.html">GDB / pwndbg</a><a href="ida-shortcuts.html">IDA Free / Binary analysis</a><a href="nmap-commands.html">Nmap commands</a><a href="pwn-checklist.html">Pwn checklist</a><a href="web-pentest-checklist.html">Web penetration testing checklist</a><a href="web-pentest-commands.html">Web penetration testing commands</a><a href="ai-mcp-bughunting-workflow.html">AI/MCP-based bug hunting workflow</a><a href="b-track-learning-map.html">Security learning map and related documents</a><a href="bof01-writeup.html">BOF01 write-up — Basic stack buffer overflow</a><a href="bof11-ida-gdb-writeup.html">BOF11 write-up — Analysis with IDA and GDB</a><a href="cve-2021-41773-path-traversal.html">CVE-2021-41773 — Apache path traversal analysis</a><a href="dreamhack-dream-casino.html">DreamHack write-up — Dream Casino (MT19937 random number prediction)</a><a href="dreamhack-xss-writeup.html">DreamHack write-up — XSS series</a><a href="htb-blue-writeup.html">THM Blue write-up — EternalBlue / MS17-010</a><a href="htb-forest-writeup.html">Hack The Box write-up — Forest</a><a href="htb-search-writeup.html">Hack The Box write-up — Search</a><a href="htb-spookifier-ssti.html">HTB Spookifier write-up — SSTI (Mako template)</a><a href="kisa-training-certificates.html">KISA Academy training record</a><a href="mobile-hacking-writeup.html">Mobile application security analysis report — jadx-gui and Frida</a><a href="nessus-ids-practice.html">Nessus and IDS lab results</a><a href="recon-ad-attack-path.html">Reconnaissance and Active Directory attack paths</a><a href="reversing-solver-writeup.html">Reverse engineering solver — IDA analysis and Python reimplementation</a><a href="system-hacking-writeup.html">Systems security write-up — BOF02 (stack buffer overflow)</a><a href="thm-cod-caper-writeup.html">THM The Cod Caper analysis — SQL injection, SSH and a local binary</a><a href="thm-ice-windows-privesc.html">THM ICE write-up — Windows follow-up analysis and privilege escalation</a><a href="thm-linux-privesc-review.html">THM Linux privilege escalation review notes</a><a href="web-fuzzing-xss-review-notes.html">Web fuzzing, XSS and IDOR review notes</a><a href="windows-lpe-topic1.html">Windows LPE Topic 1 — The permissions model</a></div></details>
 <script>const search=document.querySelector('input');search.oninput=()=>{for(const a of document.querySelectorAll('.directory a'))a.hidden=!a.textContent.toLowerCase().includes(search.value.toLowerCase().trim())}</script>
-<main><p class="eyebrow">Lab summary · 22 / 42</p><h1>Track B · Learning map</h1><p class="standfirst">How web and mobile coursework connects with the rest of this collection.</p>
-<nav class="toc"><a href="#part0">Web and mobile</a><a href="#part2">Across subjects</a></nav><h2 id="part0">Web and mobile</h2><p>The web reports focus on how applications interpret data and enforce access rules. The Android study compares what code suggests with what a running training app actually does.</p><h2 id="part2">Across subjects</h2><p>The detection notes add the perspective of an observer. The documentation guides describe how to publish those observations without exposing private records.</p>
-<p class="edition">English adaptation · Study summary. Operational steps and command lists are omitted.</p>
-</main><nav class="neighbors"><a href="ai-mcp-bughunting-workflow.html"><small>← Previous</small>AI and MCP · Workflow records</a><a href="bof01-writeup.html"><small>Next →</small>BOF01 · Stack memory fundamentals</a></nav></div></body></html>
+<main><p class="eyebrow">Full translation · 22 / 42</p><h1>Security learning map and related documents</h1><nav class="toc"><a href="#part0">1. Purpose</a><a href="#part1">2. Main areas of study</a><a href="#part2">3. Connections to core learning</a><a href="#part3">4. Criteria for turning study notes into reports</a><a href="#part4">5. Suggested review order</a><a href="#part5">6. Areas still needing work</a><a href="#part6">7. Conclusion</a></nav>
+<blockquote>
+<p>A learning map connecting my Normaltic, Red Raccoon/OSCP, THM, HTB, PortSwigger and binary exploitation notes to portfolio documents.</p>
+</blockquote>
+<h2 id="part0">1. Purpose</h2>
+<p>I documented the learning path behind each report so the portfolio would convey how the documents fit together. Hunting Master Track B combines web and mobile vulnerability analysis, report writing, AI-assisted bug hunting and CTF-style assessment. I felt it was important to present these areas separately.</p>
+<p>This document explains which courses and exercises led to which deliverables.</p>
+<h2 id="part1">2. Main areas of study</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Material covered</th>
+<th>Portfolio connections</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normaltic / Preparing a bug hunting application</td>
+<td>Track B application direction, web and mobile reporting standards</td>
+<td>README, SQLi, XSS, Mobile</td>
+</tr>
+<tr>
+<td>Red Raccoon / OSCP-style AD</td>
+<td>HTB Forest, Search, AD attack path review</td>
+<td>HTB Forest, HTB Search, Recon AD</td>
+</tr>
+<tr>
+<td>THM systems analysis and penetration testing</td>
+<td>Reconnaissance, initial access, privilege escalation, Windows follow-up analysis</td>
+<td>THM Cod Caper, THM Linux, HTB Blue, THM ICE</td>
+</tr>
+<tr>
+<td>PortSwigger / HTB Academy</td>
+<td>XSS, access control, IDOR, web fuzzing</td>
+<td>XSS report, web fuzzing/XSS/IDOR review</td>
+</tr>
+<tr>
+<td>Binary exploitation and systems security</td>
+<td>BOF, SUID, PATH, GDB/IDA analysis</td>
+<td>BOF01, BOF11, Pwn Checklist, Reversing Solver</td>
+</tr>
+<tr>
+<td>Security products and detection</td>
+<td>Nessus, Snort, Suricata, YARA, Sigma</td>
+<td>Nessus / IDS lab</td>
+</tr>
+<tr>
+<td>AI/MCP workflows</td>
+<td>HexStrike, MCP, Codex/Cursor, OSINT self-audit</td>
+<td>AI/MCP-based bug hunting workflow</td>
+</tr>
+</tbody>
+</table></div>
+<hr/>
+<h2 id="part2">3. Connections to core learning</h2>
+<h3>Web vulnerability analysis</h3>
+<p>I connected the web area to my SQL injection, XSS, login logic, IDOR and web fuzzing notes. I organized the material around tracing how input enters an HTTP request and the context in which it is interpreted, rather than memorizing payloads.</p>
+<p>Representative documents</p>
+<ul>
+<li>SQL injection report</li>
+<li>XSS report</li>
+<li>Five authentication and login logic patterns</li>
+<li>Web fuzzing, XSS and IDOR review notes</li>
+<li>Web Penetration Testing Checklist</li>
+</ul>
+<h3>Mobile analysis</h3>
+<p>I organized the mobile material around static analysis of Android APKs with jadx-gui and observation of runtime behavior with Frida. In the public document I left out real secrets and sensitive logs and focused on which classes and methods the review covered.</p>
+<p>Representative document</p>
+<ul>
+<li>Mobile application security analysis report</li>
+</ul>
+<h3>CTF-style penetration testing</h3>
+<p>I grouped the CTF and lab exercises into a learning sequence covering reconnaissance, initial access, account information, privilege escalation and evidence organization.</p>
+<p>Representative documents</p>
+<ul>
+<li>THM The Cod Caper</li>
+<li>THM Linux privilege escalation review</li>
+<li>HTB Blue</li>
+<li>THM ICE</li>
+<li>HTB Forest</li>
+<li>HTB Search</li>
+<li>HTB Spookifier</li>
+</ul>
+<h3>Systems security and reverse engineering</h3>
+<p>I connected my binary exploitation and systems security notes to BOF, ret2libc, SUID, PATH hijacking and GDB/IDA analysis. This area deals with a different layer of analysis from web and mobile. I included it as a supporting skill to demonstrate CTF assessment and problem-solving ability.</p>
+<p>Representative documents</p>
+<ul>
+<li>BOF01</li>
+<li>BOF11</li>
+<li>Reversing Solver</li>
+<li>Pwn Checklist</li>
+<li>GDB / pwndbg</li>
+<li>IDA Shortcuts</li>
+</ul>
+<hr/>
+<h2 id="part3">4. Criteria for turning study notes into reports</h2>
+<p>My original notes mixed commands, records of mistakes, flags, screenshots and temporary memos. I reorganized them for the public portfolio using these criteria.</p>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Original note</th>
+<th>Treatment in the public portfolio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flags, passwords, hashes and tokens</td>
+<td>Remove or mask</td>
+</tr>
+<tr>
+<td>Long tool output</td>
+<td>Summarize only the key evidence for a judgment</td>
+</tr>
+<tr>
+<td>Records of mistakes</td>
+<td>Reorganize by cause and a checklist to prevent recurrence</td>
+</tr>
+<tr>
+<td>Screenshots</td>
+<td>Mask any visible sensitive values before use</td>
+</tr>
+<tr>
+<td>Automated tool results</td>
+<td>Explain alongside manual verification criteria</td>
+</tr>
+<tr>
+<td>Candidates with insufficient evidence</td>
+<td>Leave pending rather than marking complete</td>
+</tr>
+</tbody>
+</table></div>
+<p>I decided to add HTB Cap, Meow and Expressway only when I had enough dedicated solution notes or screenshots to support them. I first prepared public documents from the THM, HTB and PortSwigger notes for which I had actual evidence.</p>
+<h2 id="part4">5. Suggested review order</h2>
+<p>Since readers may find it difficult to read every document from start to finish, I arranged the representative documents in the following order.</p>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Document</th>
+<th>What I wanted to show</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>SQL injection</td>
+<td>How I trace the relationship between input and database query context</td>
+</tr>
+<tr>
+<td>2</td>
+<td>XSS</td>
+<td>Understanding of HTML and DOM execution contexts and the difference between stored and reflected content</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Mobile</td>
+<td>Experience with static and dynamic Android analysis</td>
+</tr>
+<tr>
+<td>4</td>
+<td>THM The Cod Caper</td>
+<td>A case spanning SQL injection, SSH and a buffer overflow</td>
+</tr>
+<tr>
+<td>5</td>
+<td>HTB Search / Forest</td>
+<td>Analysis of account and permission relationships in Active Directory</td>
+</tr>
+<tr>
+<td>6</td>
+<td>BOF / Reversing Solver</td>
+<td>CTF-style problem-solving ability</td>
+</tr>
+<tr>
+<td>7</td>
+<td>AI/MCP Workflow</td>
+<td>Using AI to support verification rather than automate attacks</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Track B learning map</td>
+<td>How the courses and exercises connect to deliverables</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="part5">6. Areas still needing work</h2>
+<div aria-label="Scrollable table" class="table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Current status</th>
+<th>Planned improvement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HTB Cap, Meow and Expressway</td>
+<td>Insufficient dedicated evidence</td>
+<td>Write after obtaining solution notes or screenshots</td>
+</tr>
+<tr>
+<td>Mobile screenshots</td>
+<td>Few images suitable for publication</td>
+<td>Add images after masking secrets and logs</td>
+</tr>
+<tr>
+<td>Real bug bounty submission</td>
+<td>Learning and preparation</td>
+<td>Aim for a safe first submission focused on IDOR or information disclosure</td>
+</tr>
+<tr>
+<td>AI/MCP execution evidence</td>
+<td>Mainly operating criteria</td>
+<td>Add scope and manual verification logs</td>
+</tr>
+<tr>
+<td>Detection exercises</td>
+<td>Mainly concepts and rules</td>
+<td>Add alert results based on packet captures</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="part6">7. Conclusion</h2>
+<p>I created this portfolio by reorganizing notes accumulated across several courses and exercises into reports over time. I completed the core web and mobile documents first, then added Active Directory, systems security, reverse engineering, detection and AI/MCP workflows as supporting skills.</p>
+<p>I plan to add new write-ups according to whether I actually solved the exercise, whether the evidence is safe to publish and whether it connects my analysis experience to the role I am applying for.</p>
+</main><nav class="neighbors"><a href="ai-mcp-bughunting-workflow.html"><small>← Previous</small>AI/MCP-based bug hunting workflow</a><a href="bof01-writeup.html"><small>Next →</small>BOF01 write-up — Basic stack buffer overflow</a></nav></div></body></html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" role="img" aria-labelledby="title desc">
+<title id="title">LLM and MCP analysis workbench</title><desc id="desc">The design separates model providers from tool calls and records results and evidence after approval.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#607078"/></marker></defs>
+<rect width="1000" height="630" fill="#f6f5f0"/>
+<g font-family="Malgun Gothic,Apple SD Gothic Neo,sans-serif" fill="#1b252d">
+<text x="40" y="53" font-size="14" letter-spacing="2" fill="#607078">MODEL AND TOOL SEPARATION</text>
+<text x="40" y="93" font-size="28" font-weight="700">An analysis workflow separating models from tool calls</text>
+<g fill="#fff" stroke="#cbd3c9"><rect x="40" y="140" width="270" height="130"/><rect x="365" y="140" width="270" height="130"/><rect x="690" y="140" width="270" height="130"/><rect x="690" y="335" width="270" height="145"/><rect x="365" y="335" width="270" height="145"/></g>
+<rect x="40" y="335" width="270" height="145" fill="#233f51"/>
+<g font-size="24" font-weight="700"><text x="65" y="182">CLI / TUI</text><text x="390" y="182">LLM Provider</text><text x="715" y="182">MCP Client</text><text x="715" y="382">Scope and approval</text><text x="390" y="382">Tool execution</text><text x="65" y="382" fill="#fff">Results and evidence</text></g>
+<g font-size="17" fill="#607078"><text x="65" y="221">Input and run status</text><text x="390" y="221">Ollama / Qwen</text><text x="715" y="221">Tools on the chosen server</text><text x="715" y="421">Per-call permissions</text><text x="390" y="421">Failures and repeated calls</text></g>
+<g font-size="16" fill="#d5e1e5"><text x="65" y="420">Success · Partial · Failed · Unknown</text><text x="65" y="449">Log path and SHA-256</text></g>
+<g fill="none" stroke="#607078" stroke-width="2" marker-end="url(#arrow)"><path d="M310 205H350"/><path d="M635 205H675"/><path d="M825 270V320"/><path d="M690 407H650"/><path d="M365 407H325"/></g>
+<path d="M175 335V292H500V279" fill="none" stroke="#a6b3b7" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<text x="40" y="550" font-size="17" fill="#607078">Roles and execution flow from the configuration notes</text>
+<text x="40" y="581" font-size="15" fill="#607078">Execution results inform the analysis. Records link each decision to its evidence.</text>
+</g></svg>
