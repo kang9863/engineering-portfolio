@@ -5,7 +5,7 @@ South Korea · Open to remote work and freelance projects
 
 I build Python tools that help people follow automated work and check its results. My current project, HAUNT, brings agent activity, usage data, and report review into one terminal interface.
 
-[Interactive project demo](https://kang9863.github.io/security-portfolio/#haunt-views) · [Python sample](usage.py) · [Test suite](tests/test_usage.py) · [GitHub profile](https://github.com/kang9863)
+[English portfolio](https://kang9863.github.io/engineering-portfolio/) · [Interactive project demo](https://kang9863.github.io/security-portfolio/#haunt-views) · [Python sample](usage.py) · [Test suite](tests/test_usage.py) · [GitHub profile](https://github.com/kang9863)
 
 ## Selected project — HAUNT
 

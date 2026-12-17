@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Munsik Kang — Python Developer &amp; AI Systems</title>
+<meta name="description" content="Explore Munsik Kang’s Python projects, AI workflow interfaces and software testing examples.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#top"><b>MK</b> Munsik Kang</a><nav><a href="#work">Work</a><a href="#testing">Testing</a><a href="#about">About</a><a href="https://github.com/kang9863">GitHub ↗</a></nav></header>
+<main id="top">
+<section class="hero">
+<div><div class="tag"><i></i> Open to remote &amp; freelance work</div>
+<h1>Munsik Kang<span>.</span></h1>
+<h2>Python developer<br>focused on AI systems.</h2>
+<p>I build tools that help people follow automated work, check the results and understand what went wrong.</p>
+<div class="actions"><a class="button" href="#work">Explore my work ↓</a><a href="#contact">Get in touch ↗</a></div></div>
+<div class="console">
+<div class="bar">HAUNT &nbsp; / &nbsp; ACTIVITY <small>DEMO</small></div>
+<div class="display">
+<div class="label">Agent timeline <small>00:42</small></div>
+<div class="timeline">
+<div>Collect<s style="--x:1%;--w:29%"></s></div>
+<div>Process<s style="--x:18%;--w:40%"></s></div>
+<div>Validate<s style="--x:42%;--w:36%"></s></div>
+<div>Review<s style="--x:78%;--w:21%"></s></div>
+</div>
+<div class="scale"><span>0s</span><span>14s</span><span>28s</span><span>42s</span></div>
+<div class="readout"><div>Tasks completed<strong>04</strong></div><div>Awaiting review<strong>01</strong></div></div>
+</div></div></section>
+<section id="work"><div class="kicker">01 / Selected project</div>
+<div class="split"><div><h2>HAUNT</h2><p>A terminal workspace for reviewing AI-assisted security research. I designed six views to show how a task moves from execution to human review.</p><div class="tools">Python · Textual · pytest</div>
+<div class="actions"><a href="https://kang9863.github.io/security-portfolio/#haunt-views">Try the interface (Korean) ↗</a></div></div>
+<div><article><h3>Progress and review</h3>Finishing an automated task doesn’t mean someone has checked the result. The dashboard tracks those states separately.</article>
+<article><h3>Usage and cost</h3>The reporting layer separates recorded usage from forecasts. It only shows a cost when a unit price is available.</article>
+<article><h3>Document compatibility</h3>A typed document model supports existing dictionary-style callers. Tests check data conversion and independent copies.</article></div></div></section>
+<section id="testing"><div class="kicker">02 / Interactive code sample</div>
+<div class="split"><div><h2>One event,<br>two months.</h2><p>At 15:30 UTC on December 31, it’s already January in Seoul. What happens to a monthly usage report when you switch calendars?</p>
+<p>Choose a time zone to see how the same 150 tokens affect the forecast. This standalone example uses synthetic data.</p>
+<div class="actions"><a href="https://github.com/kang9863/engineering-portfolio/blob/main/usage.py">Python source ↗</a><a href="https://github.com/kang9863/engineering-portfolio/blob/main/tests/test_usage.py">Tests ↗</a></div></div>
+<div class="demo"><div role="group" aria-label="Reporting time zone"><button aria-pressed="true">UTC</button><button aria-pressed="false">Asia/Seoul</button></div>
+<div aria-live="polite"><p id="date">Dec 31, 2026 · 15:30</p><div class="metric">Recorded tokens <b>150</b></div><div class="metric">Month-end estimate <b id="estimate">150</b></div><p id="math">150 × 31 days ÷ 31 elapsed days</p></div>
+<details><summary>What did the tests catch?</summary>A formula assuming every month has 28 days passed a February-only check. The new suite covers 28, 29, 30 and 31 days. It also checks whether missing data stays distinct from a recorded zero.</details></div></div></section>
+<section id="about"><div class="kicker">03 / Background</div><div class="split"><h2>Training &amp;<br>technical writing</h2>
+<div><article><h3>KISA Academy · 2026</h3>252 hours across four cybersecurity courses, including a 200-hour program in web and mobile security.</article>
+<article><h3>42 technical resources</h3>I document design decisions, experiments and lessons from hands-on training in Korean.<div class="actions"><a href="https://kang9863.github.io/security-portfolio/#reports">Browse the collection ↗</a></div></article></div></div></section>
+<footer id="contact"><div class="kicker">Contact / South Korea</div><h2>Let’s work together.</h2><div class="actions"><a class="button" href="https://kang9863.github.io/security-portfolio/#about">Contact details ↗</a><a href="https://github.com/kang9863/engineering-portfolio">Portfolio repository ↗</a></div></footer>
+</main>
+<script>
+const controls = document.querySelectorAll('button');
+controls.forEach((button, index) => button.onclick = () => {
+  controls.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  const days = index ? 1 : 31;
+  document.querySelector('#date').textContent = index ? 'Jan 1, 2027 · 00:30' : 'Dec 31, 2026 · 15:30';
+  document.querySelector('#estimate').textContent = (150 * 31 / days).toLocaleString('en-US');
+  document.querySelector('#math').textContent = '150 × 31 days ÷ ' + days + (index ? ' elapsed day' : ' elapsed days');
+});
+</script>
+</body></html>
