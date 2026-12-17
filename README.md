@@ -5,12 +5,12 @@ South Korea · Open to remote work and freelance projects
 
 I build Python tools that help people follow automated work and check its results. My current project, HAUNT, brings agent activity, usage data, and report review into one terminal interface.
 
-[English portfolio](https://kang9863.github.io/engineering-portfolio/) · [Interactive project demo](https://kang9863.github.io/security-portfolio/#haunt-views) · [Python sample](usage.py) · [Test suite](tests/test_usage.py) · [GitHub profile](https://github.com/kang9863)
+[English portfolio](https://kang9863.github.io/engineering-portfolio/) · [Interactive project demo](https://kang9863.github.io/engineering-portfolio/#haunt-views) · [Python sample](usage.py) · [Test suite](tests/test_usage.py) · [GitHub profile](https://github.com/kang9863)
 
 ## Selected project — HAUNT
 
 **Personal project · Python, Textual, pytest**<br>
-[Explore the six views](https://kang9863.github.io/security-portfolio/#haunt-views) · [Design notes in Korean](https://kang9863.github.io/security-portfolio/#ai)
+[Explore the six views](https://kang9863.github.io/engineering-portfolio/#haunt-views) · [Design notes](https://kang9863.github.io/engineering-portfolio/#ai)
 
 When several AI tasks run together, a finished task can still need human review. HAUNT separates execution progress from review status so a reviewer can see what ran, what needs attention, and what is ready for a report.
 
@@ -46,9 +46,9 @@ The sample is a separate, AI-assisted demonstration inspired by a HAUNT reportin
 
 ## Training and technical writing
 
-- **KISA Academy** — 252 hours across four cybersecurity courses, including a 200-hour web and mobile program. [Training record](https://kang9863.github.io/security-portfolio/#about)
+- **KISA Academy** — 252 hours across four cybersecurity courses, including a 200-hour web and mobile program. [Training record](https://kang9863.github.io/engineering-portfolio/#about)
 - **Technical writing** — A collection of 42 Korean-language resources covering personal projects, design decisions, and lab notes. [Browse the collection](https://kang9863.github.io/security-portfolio/#reports)
 
 ## Contact
 
-For project inquiries and remote opportunities, see the [contact section of my portfolio](https://kang9863.github.io/security-portfolio/#about).
+For project inquiries and remote opportunities, see the [contact section of my portfolio](https://kang9863.github.io/engineering-portfolio/#about).

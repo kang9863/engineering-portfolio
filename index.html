@@ -1,60 +1,332 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Munsik Kang — Python Developer &amp; AI Systems</title>
-<meta name="description" content="Explore Munsik Kang’s Python projects, AI workflow interfaces and software testing examples.">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header><a class="brand" href="#top"><b>MK</b> Munsik Kang</a><nav><a href="#work">Work</a><a href="#testing">Testing</a><a href="#about">About</a><a href="https://github.com/kang9863">GitHub ↗</a></nav></header>
-<main id="top">
-<section class="hero">
-<div><div class="tag"><i></i> Open to remote &amp; freelance work</div>
-<h1>Munsik Kang<span>.</span></h1>
-<h2>Python developer<br>focused on AI systems.</h2>
-<p>I build tools that help people follow automated work, check the results and understand what went wrong.</p>
-<div class="actions"><a class="button" href="#work">Explore my work ↓</a><a href="#contact">Get in touch ↗</a></div></div>
-<div class="console">
-<div class="bar">HAUNT &nbsp; / &nbsp; ACTIVITY <small>DEMO</small></div>
-<div class="display">
-<div class="label">Agent timeline <small>00:42</small></div>
-<div class="timeline">
-<div>Collect<s style="--x:1%;--w:29%"></s></div>
-<div>Process<s style="--x:18%;--w:40%"></s></div>
-<div>Validate<s style="--x:42%;--w:36%"></s></div>
-<div>Review<s style="--x:78%;--w:21%"></s></div>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Munsik Kang’s portfolio of Python projects, AI systems and security coursework. Explore HAUNT and 42 English entries." name="description"/><meta content="#0f1412" name="theme-color"/><title>Munsik Kang — Security &amp; Python Engineering</title><link href="assets/favicon.svg" rel="icon"/><link href="styles.css" rel="stylesheet"/><script defer="" src="common.js"></script><script defer="" src="app.js"></script><link href="assets/haunt/preview.css" rel="stylesheet"/><script defer="" src="assets/haunt/preview.js"></script></head><body id="home"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="page-shell header-inner"><a class="brand" href="./"><span class="brand-mark">K</span><span>Munsik Kang<small>Security &amp; Engineering</small></span></a><button aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" class="menu-toggle" data-menu-button="">☰</button><nav aria-label="Navigation" id="site-menu"><a href="./#haunt">HAUNT</a><a href="./#haunt-views">Views</a><a href="./#projects">Reports</a><a href="./#ai">AI systems</a><a href="./#reports">Library</a><a href="./#docs">References</a><a href="./#about">About</a><a href="python.html#testing">Python</a></nav></div></header><main id="main">
+<section aria-labelledby="intro-title" class="intro" id="haunt">
+<div class="page-shell intro-layout">
+<div class="project-lead">
+<p class="eyebrow"><span aria-hidden="true"></span> Personal project  /  AI &amp; SECURITY</p>
+<h1 id="intro-title"><span>HAUNT</span> AI Bug Bounty Orchestrator</h1>
+<p class="intro-text">A terminal workspace for following AI activity, reviewing findings and drafting reports. Six views separate work in progress from results waiting for human review.</p>
+<div class="intro-actions">
+<a class="button primary" href="library/haunt-dashboard.html">Project overview <span aria-hidden="true">↗</span></a>
+<a aria-controls="screens" aria-haspopup="dialog" class="button ghost" data-preview-open="" href="?snapshot=wide">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="18"><rect height="16" rx="3" width="20" x="2" y="4"></rect><path d="m6 9 3 3-3 3m6 0h6"></path></svg>
+     Open dashboard
+    </a>
 </div>
-<div class="scale"><span>0s</span><span>14s</span><span>28s</span><span>42s</span></div>
-<div class="readout"><div>Tasks completed<strong>04</strong></div><div>Awaiting review<strong>01</strong></div></div>
-</div></div></section>
-<section id="work"><div class="kicker">01 / Selected project</div>
-<div class="split"><div><h2>HAUNT</h2><p>A terminal workspace for reviewing AI-assisted security research. I designed six views to show how a task moves from execution to human review.</p><div class="tools">Python · Textual · pytest</div>
-<div class="actions"><a href="https://kang9863.github.io/security-portfolio/#haunt-views">Try the interface (Korean) ↗</a></div></div>
-<div><article><h3>Progress and review</h3>Finishing an automated task doesn’t mean someone has checked the result. The dashboard tracks those states separately.</article>
-<article><h3>Usage and cost</h3>The reporting layer separates recorded usage from forecasts. It only shows a cost when a unit price is available.</article>
-<article><h3>Document compatibility</h3>A typed document model supports existing dictionary-style callers. Tests check data conversion and independent copies.</article></div></div></section>
-<section id="testing"><div class="kicker">02 / Interactive code sample</div>
-<div class="split"><div><h2>One event,<br>two months.</h2><p>At 15:30 UTC on December 31, it’s already January in Seoul. What happens to a monthly usage report when you switch calendars?</p>
-<p>Choose a time zone to see how the same 150 tokens affect the forecast. This standalone example uses synthetic data.</p>
-<div class="actions"><a href="https://github.com/kang9863/engineering-portfolio/blob/main/usage.py">Python source ↗</a><a href="https://github.com/kang9863/engineering-portfolio/blob/main/tests/test_usage.py">Tests ↗</a></div></div>
-<div class="demo"><div role="group" aria-label="Reporting time zone"><button aria-pressed="true">UTC</button><button aria-pressed="false">Asia/Seoul</button></div>
-<div aria-live="polite"><p id="date">Dec 31, 2026 · 15:30</p><div class="metric">Recorded tokens <b>150</b></div><div class="metric">Month-end estimate <b id="estimate">150</b></div><p id="math">150 × 31 days ÷ 31 elapsed days</p></div>
-<details><summary>What did the tests catch?</summary>A formula assuming every month has 28 days passed a February-only check. The new suite covers 28, 29, 30 and 31 days. It also checks whether missing data stays distinct from a recorded zero.</details></div></div></section>
-<section id="about"><div class="kicker">03 / Background</div><div class="split"><h2>Training &amp;<br>technical writing</h2>
-<div><article><h3>KISA Academy · 2026</h3>252 hours across four cybersecurity courses, including a 200-hour program in web and mobile security.</article>
-<article><h3>42 technical resources</h3>I document design decisions, experiments and lessons from hands-on training in Korean.<div class="actions"><a href="https://kang9863.github.io/security-portfolio/#reports">Browse the collection ↗</a></div></article></div></div></section>
-<footer id="contact"><div class="kicker">Contact / South Korea</div><h2>Let’s work together.</h2><div class="actions"><a class="button" href="https://kang9863.github.io/security-portfolio/#about">Contact details ↗</a><a href="https://github.com/kang9863/engineering-portfolio">Portfolio repository ↗</a></div></footer>
-</main>
-<script>
-const controls = document.querySelectorAll('button');
-controls.forEach((button, index) => button.onclick = () => {
-  controls.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  const days = index ? 1 : 31;
-  document.querySelector('#date').textContent = index ? 'Jan 1, 2027 · 00:30' : 'Dec 31, 2026 · 15:30';
-  document.querySelector('#estimate').textContent = (150 * 31 / days).toLocaleString('en-US');
-  document.querySelector('#math').textContent = '150 × 31 days ÷ ' + days + (index ? ' elapsed day' : ' elapsed days');
-});
-</script>
-</body></html>
+<div class="intro-index">
+<a href="#haunt-views">Views <span aria-hidden="true">↓</span></a>
+<a href="#projects">Selected reports <span aria-hidden="true">↓</span></a>
+<a href="#reports">All 42 resources <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<figure aria-label="Four parts of HAUNT" class="project-map">
+<div aria-label="Choose a description" class="map-art" role="group">
+<picture>
+<source media="(prefers-reduced-motion: no-preference)" srcset="assets/haunt/orchestration.svg?v=3#flow"/>
+<img alt="Four roles connected to HAUNT" fetchpriority="high" height="520" src="assets/haunt/orchestration.svg" width="800"/>
+</picture>
+<button aria-controls="role-agents" aria-label="AI agents" aria-pressed="true" data-role="agents" type="button"></button>
+<button aria-controls="role-progress" aria-label="Progress" aria-pressed="false" data-role="progress" type="button"></button>
+<button aria-controls="role-review" aria-label="Review" aria-pressed="false" data-role="review" type="button"></button>
+<button aria-controls="role-report" aria-label="Reports" aria-pressed="false" data-role="report" type="button"></button>
+</div>
+<div aria-label="Role navigation" class="map-controls" role="group">
+<button aria-label="Previous role" data-step="-1" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg></button>
+<span aria-hidden="true"><b id="map-current">01</b> / 04</span>
+<button aria-label="Next role" data-step="1" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button>
+</div>
+<figcaption aria-atomic="true" aria-live="polite">
+<p id="role-agents"><strong>AI agents</strong>Read conversations, logs and agent status in Decepticon.</p>
+<p hidden="" id="role-progress"><strong>Progress</strong>Check the current stage and elapsed time to see which tasks are still running.</p>
+<p hidden="" id="role-review"><strong>Review</strong>Filter findings by severity and inspect the details and review status of each item.</p>
+<p hidden="" id="role-report"><strong>Reports</strong>Check report quality and preview a version with identifiers hidden.</p>
+</figcaption>
+</figure>
+</div>
+<dialog aria-labelledby="screens-title" class="preview" data-layout="wide" id="screens">
+<header class="preview-bar">
+<h2 class="preview-title" id="screens-title"><span aria-hidden="true">◆</span> HAUNT <small>AI BUG BOUNTY · DEMO</small></h2>
+<div aria-label="Window size" class="switch" role="group">
+<button aria-pressed="true" data-preview="wide" type="button">Wide</button>
+<button aria-pressed="false" data-preview="split" type="button">Split</button>
+</div>
+<button aria-controls="demo-options" aria-expanded="false" id="demo-settings" type="button">
+<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"></path><circle cx="9" cy="7" r="2.5"></circle><circle cx="15" cy="17" r="2.5"></circle></svg>Settings
+   </button>
+<form method="dialog"><button aria-label="Close" class="preview-close" type="submit">×</button></form>
+</header>
+<form hidden="" id="demo-options">
+<fieldset>
+<legend>Accent</legend>
+<label><input checked="" name="accent" type="radio" value="mint"/>Mint</label>
+<label><input name="accent" type="radio" value="blue"/>Blue</label>
+<label><input name="accent" type="radio" value="violet"/>Violet</label>
+</fieldset>
+<fieldset>
+<legend>Density</legend>
+<label><input checked="" name="density" type="radio" value="normal"/>Default</label>
+<label><input name="density" type="radio" value="compact"/>Compact</label>
+</fieldset>
+<fieldset>
+<legend>Text size</legend>
+<label><input checked="" name="size" type="radio" value="normal"/>Default</label>
+<label><input name="size" type="radio" value="large"/>Large</label>
+</fieldset>
+<div><button type="reset">Reset</button><button id="demo-done" type="button">Done</button></div>
+</form>
+<div aria-label="HAUNT demo tabs" class="demo-nav" role="group">
+<button aria-pressed="true" autofocus="" data-page="overview"><span>1 Dashboard</span><small>Home</small></button>
+<button aria-pressed="false" data-page="progress"><span>2 Pipeline</span><small>Run</small></button>
+<button aria-pressed="false" data-page="checks"><span>3 Findings</span><small>Review</small></button>
+<button aria-pressed="false" data-page="scope"><span>4 Targets</span><small>Scope</small></button>
+<button aria-pressed="false" data-page="summary"><span>5 Report</span><small>Report</small></button>
+<button aria-pressed="false" data-page="agents"><span>6 Decepticon</span><small>AI</small></button>
+</div>
+<div class="demo-body">
+<section aria-label="Run overview" data-view="overview">
+<div class="run-heading">
+<h3>AI Bug Bounty Orchestrator <small>Run #08 · 30×</small></h3>
+<div class="replay-tools"></div>
+</div>
+<div class="demo-stats">
+<button data-page="checks"><b data-left="">00</b>Pending</button>
+<button data-page="progress"><b aria-live="polite" data-found="">00</b>Findings</button>
+<button data-page="summary"><b data-done="">00</b>Reviewed</button>
+</div>
+<div class="demo-grid">
+<button class="demo-panel" data-page="checks">
+<strong>FINDINGS <i>By severity ↗</i></strong>
+<span id="overview-empty">No findings yet.</span>
+</button>
+<button class="demo-panel" data-page="agents">
+<strong>AI AGENT <i>Activity ↗</i></strong>
+<span><b>Agent</b><i>Decepticon</i></span>
+<span><b>Run status</b><span aria-label="Agent progress" class="replay-track" role="progressbar"><i></i></span><i data-session=""></i><span data-percent=""></span></span>
+<span class="latest-entry"><b>Latest</b><i id="agent-latest"></i></span>
+</button>
+<button class="demo-panel" data-page="progress">
+<strong>PIPELINE <i>Run history ↗</i></strong>
+<span><b>Stage</b><span aria-label="Pipeline progress" class="replay-track stage-strip" role="progressbar"><i></i><i></i><i></i></span><span data-run-stage=""></span></span>
+<span><b>Scope</b><i>Target 01</i></span>
+<span><b>Elapsed</b><i data-elapsed=""></i></span>
+</button>
+<button class="demo-panel" data-page="summary">
+<strong>REPORT <i>Preview ↗</i></strong>
+<span><b>Reviewed</b><meter aria-label="Review progress" data-reviewed="" max="1" value="0"></meter><span data-fraction="">0 / 0</span></span>
+<span><b>Pending</b><i data-pending-list="">None</i></span>
+<span><b>Reviewed</b><i data-done-list="">None</i></span>
+</button>
+</div>
+</section>
+<section aria-label="Pipeline history" class="record" data-view="progress" hidden="">
+<div class="run-heading"><h3>Pipeline <small>Run #08 · 30×</small></h3><div class="replay-tools"></div></div>
+<dl class="readouts">
+<div><dt>Current stage</dt><dd data-run-stage="" id="run-stage"></dd></div>
+<div><dt>Progress</dt><dd data-percent=""></dd></div>
+<div><dt>Elapsed</dt><dd data-elapsed=""></dd></div>
+<div><dt>Findings</dt><dd id="run-count"></dd></div>
+</dl>
+<div aria-label="Pipeline progress" class="replay-track stage-strip" role="progressbar"><i></i><i></i><i></i></div>
+<div class="record-pair stage-pair">
+<div class="record-card">
+<h4>PIPELINE <small>Stage duration</small></h4>
+<div aria-label="Choose stage" id="demo-steps" role="group"></div>
+</div>
+<div class="record-card">
+<h4>STEP DETAIL <small id="detail-number"></small></h4>
+<div aria-label="Stage details" class="record-switch" role="group">
+<button aria-pressed="false" data-step-view="times">Progress</button>
+<button aria-pressed="false" data-step-view="results">Result</button>
+<button aria-pressed="true" data-step-view="log">Log</button>
+<button hidden="" id="follow-step">Live stage ↩</button>
+</div>
+<div hidden="" id="step-record"></div>
+<div aria-label="Pipeline log" class="event-log replay-feed" id="pipeline-log" role="log" tabindex="0"></div>
+<div class="time-scale">
+<div aria-hidden="true" id="step-timeline"></div>
+<div><time>11:20:00</time><span>Total time</span><time>11:38:24</time></div>
+</div>
+<button class="record-action" data-page="checks">View findings →</button>
+</div>
+</div>
+</section>
+<section aria-label="Review findings" class="record" data-view="checks" hidden="">
+<div class="run-heading">
+<h3>Findings <small>Demo #08 · 30×</small></h3>
+<div class="record-progress">
+<span data-run-stage=""></span><div aria-label="Playback progress" class="replay-track" role="progressbar"><i></i></div>
+<span data-percent=""></span><span data-elapsed=""></span>
+</div>
+<div class="replay-tools"></div>
+</div>
+<div class="record-tools">
+<div aria-label="Filter by severity" class="record-switch" id="severity-options" role="group"></div>
+<select aria-label="Review status" id="review-filter">
+<option value="all">Any status</option><option value="waiting">Pending</option><option value="done">Reviewed</option>
+</select>
+</div>
+<div class="record-card">
+<h4>FINDINGS <small><span id="match-count" role="status"></span> · Pending <b data-left="">00</b> items</small></h4>
+<table class="record-table findings-table">
+<thead><tr><th>Review</th><th>Severity</th><th>Item</th><th class="optional">Source</th><th>Status</th></tr></thead>
+<tbody id="review-rows"></tbody>
+</table>
+<p class="no-records" id="awaiting-findings">Findings appear as the sample log plays.</p>
+<div class="no-records" hidden="" id="no-results">No items match. <button class="record-action" id="clear-filters">Reset filters</button></div>
+</div>
+<div class="record-card" id="selected-record">
+<h4>FINDING DETAILS <small>Identifiers hidden</small></h4>
+<div data-finding-detail=""></div>
+</div>
+<div class="record-actions">
+<small>Checked items appear as reviewed in the summary and report.</small>
+<button class="record-action" data-page="summary">Preview report →</button>
+</div>
+</section>
+<section aria-label="Registered scope" class="record" data-view="scope" hidden="">
+<div class="run-heading"><h3>Targets <small>Program details</small></h3><span>1 target</span></div>
+<div class="record-card">
+<h4>TARGETS <small>1 / 1</small></h4>
+<table class="record-table">
+<thead><tr><th>Scope</th><th>Program</th><th class="optional">Domain</th><th class="optional">Scope</th><th>Status</th><th class="optional">Schedule</th></tr></thead>
+<tbody><tr class="chosen"><th scope="row">Target 01</th><td>Demo program</td><td class="optional">Private</td><td class="optional">2 in · 1 out</td><td class="done">Registered</td><td class="optional">Not set</td></tr></tbody>
+</table>
+</div>
+<div class="record-pair">
+<div class="record-card">
+<h4>TARGET DETAIL <small>Target 01</small></h4>
+<dl class="record-fields">
+<div><dt>Program</dt><dd>Demo program</dd></div>
+<div><dt>Program URL</dt><dd>Private</dd></div>
+<div><dt>Domain</dt><dd>Private</dd></div>
+<div><dt>Schedule</dt><dd>Not set</dd></div>
+</dl>
+</div>
+<div class="record-card">
+<h4>SCOPE <small>Identifiers hidden</small></h4>
+<details class="scope-record" data-default-open="" open=""><summary>In scope · 2</summary><div class="asset-ids"><span>Sample A</span><span>Sample B</span></div></details>
+<details class="scope-record"><summary>Excluded · 1</summary><div class="asset-ids"><span>Sample C</span></div></details>
+</div>
+</div>
+<div class="record-actions"><small>Target 01 · Run #08</small><button class="record-action" data-page="progress">View run history →</button></div>
+</section>
+<section aria-label="Report preview" class="record" data-view="summary" hidden="">
+<div class="run-heading">
+<h3>Report <small>Demo #08 · 30×</small></h3>
+<div class="record-progress">
+<span data-run-stage=""></span><div aria-label="Playback progress" class="replay-track" role="progressbar"><i></i></div>
+<span data-percent=""></span><span data-elapsed=""></span>
+</div>
+<div class="replay-tools"></div>
+</div>
+<div class="record-pair report-pair">
+<div class="record-card">
+<h4>QUALITY CHECK</h4>
+<div class="quality-block"><span>Review rate</span><strong id="review-rate"></strong><meter aria-label="Reviewed count" data-report-meter="" max="1" value="0"></meter></div>
+<dl class="record-fields">
+<div><dt>Severity</dt><dd class="done" id="classified-count"></dd></div>
+<div><dt>Identifiers</dt><dd class="done">Hidden</dd></div>
+<div><dt>Pending</dt><dd id="quality-pending"></dd></div>
+</dl>
+<div class="report-severity">
+<small>Severity breakdown</small>
+<div id="severity-counts"></div>
+</div>
+<button class="record-action" data-page="checks">Edit reviews →</button>
+</div>
+<div class="record-card">
+<h4>PREVIEW <small id="report-phase"></small></h4>
+<div class="report-heading">
+<h5>Review report</h5>
+<p>Target 01 · Decepticon · <span>11:20:00 – <time id="report-time"></time></span></p>
+</div>
+<div aria-label="Report display" class="record-switch" role="group">
+<button aria-pressed="true" data-report-view="all">All items</button>
+<button aria-pressed="false" data-report-view="done">Reviewed only</button>
+</div>
+<table class="record-table">
+<thead><tr><th>Severity</th><th>Item</th><th>Review status</th></tr></thead>
+<tbody id="report-rows"></tbody>
+</table>
+<p class="no-records" id="empty-report"></p>
+<p aria-live="polite" data-report-count=""></p>
+</div>
+</div>
+</section>
+<section aria-label="Agent history" class="record" data-view="agents" hidden="">
+<div class="run-heading"><h3>Decepticon <small>Run #08 · 30×</small></h3><div class="replay-tools"></div></div>
+<div class="phase-line">
+<b>PHASE</b><div aria-label="Agent progress" class="replay-track" role="progressbar"><i></i></div><span data-percent=""></span><span data-elapsed=""></span>
+<div aria-label="Severity totals" id="phase-counts"></div>
+</div>
+<div class="record-pair agent-pair">
+<div class="record-card">
+<h4>AGENT <small id="agent-stage"></small></h4>
+<div aria-label="Activity types" class="record-switch agent-switch" role="group">
+<button aria-pressed="true" data-log="transcript">Transcript</button>
+<button aria-pressed="false" data-log="log">Log</button>
+<button aria-pressed="false" data-log="state">State</button>
+<button aria-pressed="false" data-log="history">History</button>
+<button aria-pressed="false" data-log="blue">Blue Team</button>
+<button aria-pressed="false" data-log="plugins">Plugins</button>
+</div>
+<div aria-label="Agent activity" class="transcript replay-feed" data-entries="transcript" role="log" tabindex="0"></div>
+<div aria-label="Session log" class="event-log replay-feed" data-entries="log" hidden="" role="log" tabindex="0"></div>
+<dl class="record-fields" data-entries="state" hidden="">
+<div><dt>Agent</dt><dd>Decepticon</dd></div>
+<div><dt>Status</dt><dd class="done" data-session=""></dd></div>
+<div><dt>Elapsed</dt><dd data-elapsed=""></dd></div>
+<div><dt>Reviewed</dt><dd data-fraction=""></dd></div>
+</dl>
+<div data-entries="history" hidden="">
+<table class="record-table"><thead><tr><th>Run</th><th>Start</th><th>Status</th><th>Count</th></tr></thead>
+<tbody><tr><td>#08</td><td>11:20</td><td class="done" data-session=""></td><td id="history-count"></td></tr></tbody>
+</table>
+</div>
+<p class="no-records" data-entries="blue" hidden="">No Blue Team entries in this demo.</p>
+<p class="no-records" data-entries="plugins" hidden="">No plugin entries in this demo.</p>
+</div>
+<div class="record-card">
+<h4>FINDINGS <small id="agent-count"></small></h4>
+<table class="record-table"><thead><tr><th>Severity</th><th>Item</th><th>Status</th></tr></thead><tbody id="agent-rows"></tbody></table>
+<p class="no-records" id="agent-empty">No findings yet.</p>
+<div data-finding-detail=""></div>
+<button class="record-action" data-page="checks" id="agent-review">Review selection →</button>
+</div>
+</div>
+</section>
+</div>
+<footer class="preview-foot"><span>Sample data · Resets on close</span><a href="?snapshot=wide" rel="noopener" target="_blank">Snapshot ↗</a><button aria-pressed="false" id="expand-record" type="button">Expand ⤢</button></footer>
+</dialog>
+</section>
+<section aria-labelledby="views-title" class="section section-muted" id="haunt-views">
+<div class="page-shell">
+<div class="section-heading">
+<p class="eyebrow">HAUNT   /   INTERFACE</p>
+<h2 id="views-title">Explore HAUNT</h2>
+<p>Choose a view to try it with simulated data.</p>
+</div>
+<div class="view-links">
+<button aria-controls="screens" aria-haspopup="dialog" data-preview-open="overview"><span>01</span>Dashboard<small>Run summary and severity breakdown</small></button>
+<button aria-controls="screens" aria-haspopup="dialog" data-preview-open="progress"><span>02</span>Pipeline<small>Stage progress and elapsed time</small></button>
+<button aria-controls="screens" aria-haspopup="dialog" data-preview-open="checks"><span>03</span>Findings<small>Findings and review status</small></button>
+<button aria-controls="screens" aria-haspopup="dialog" data-preview-open="scope"><span>04</span>Targets<small>Programs and scope</small></button>
+<button aria-controls="screens" aria-haspopup="dialog" data-preview-open="summary"><span>05</span>Report<small>Report quality and preview</small></button>
+<button aria-controls="screens" aria-haspopup="dialog" data-preview-open="agents"><span>06</span>Decepticon<small>Agent status and activity history</small></button>
+</div>
+</div>
+</section>
+<section class="section page-shell" id="projects"><div class="section-heading"><p class="eyebrow">SELECTED REPORTS</p><h2>Selected security reports</h2><p>English summaries of web, mobile and systems coursework from controlled labs.</p></div><div class="featured-grid"><a class="featured-card" href="library/sql-injection-report-sample.html"><div class="card-top"><span class="card-icon">Web</span><span class="card-label">Lab summary</span></div><h3>SQL injection</h3><p>How a report connects database behavior with safe handling of user input.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/xss-report-sample.html"><div class="card-top"><span class="card-icon">Web</span><span class="card-label">Lab summary</span></div><h3>Cross-site scripting</h3><p>Why rendering context matters when reviewing browser behavior.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/mobile-hacking-writeup.html"><div class="card-top"><span class="card-icon">Mobile</span><span class="card-label">Lab summary</span></div><h3>Android application security</h3><p>Comparing static code evidence with runtime observations in two training apps.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/htb-forest-writeup.html"><div class="card-top"><span class="card-icon">AD</span><span class="card-label">Lab summary</span></div><h3>Hack The Box · Forest</h3><p>How directory permissions affect the interpretation of an identity review.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/htb-search-writeup.html"><div class="card-top"><span class="card-icon">AD</span><span class="card-label">Lab summary</span></div><h3>Hack The Box · Search</h3><p>Reading access decisions across services and identity boundaries.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/thm-cod-caper-writeup.html"><div class="card-top"><span class="card-icon">Web</span><span class="card-label">Lab summary</span></div><h3>TryHackMe · The Cod Caper</h3><p>Separating web, operating system and application evidence in one lab report.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a></div><a class="team-highlight" href="library/juice-shop-team-project.html"><span class="card-icon">TEAM</span><div><span class="card-label">Team project · AI tools</span><h3>OWASP Juice Shop</h3><p>My role in the team and how we distinguished tool availability from verified results.</p></div><span aria-hidden="true">↗</span></a></section>
+<section class="section section-muted" id="ai"><div class="page-shell"><div class="section-heading"><p class="eyebrow">RECENT AI WORK</p><h2>AI tools and design decisions</h2><p>Configuration notes describe work with existing tools. Design studies cover proposals and their limits.</p></div><div class="featured-grid ai-grid"><a class="featured-card" href="library/multi-llm-mcp-workbench.html"><div class="card-top"><span class="card-icon">AI</span><span class="card-label">Configuration notes</span></div><h3>A multi-model MCP workspace</h3><p>Separate model selection, tool access and result handling.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/claude-local-orchestration.html"><div class="card-top"><span class="card-icon">AI</span><span class="card-label">Configuration notes</span></div><h3>Claude and local models</h3><p>How a coordinator, local models and audit records fit together.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/qwen-python-runtime.html"><div class="card-top"><span class="card-icon">AI</span><span class="card-label">Configuration notes</span></div><h3>A shared Python launcher for Qwen</h3><p>One entry point for CLI, terminal and web interfaces.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/ai-execution-evidence.html"><div class="card-top"><span class="card-icon">AI</span><span class="card-label">Configuration notes</span></div><h3>Execution evidence</h3><p>How to record success, partial output, failure and uncertain outcomes.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/ai-role-orchestration-design.html"><div class="card-top"><span class="card-icon">AI</span><span class="card-label">Design study</span></div><h3>AI roles and human review</h3><p>Separate coordination, specialist review and decisions about model usage.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a><a class="featured-card" href="library/ai-quant-orchestrator-design.html"><div class="card-top"><span class="card-icon">AI</span><span class="card-label">Design study</span></div><h3>A quantitative research workflow</h3><p>A design for comparing analyses against the same time-stamped inputs.</p><span class="card-more">Read entry <span aria-hidden="true">↗</span></span></a></div></div></section>
+<section class="section page-shell" id="skills"><div class="section-heading"><p class="eyebrow">LEARNING AREAS</p><h2>Explore by topic</h2></div><div class="skill-grid">
+<a href="?category=engineering#reports"><span>Engineering</span><h3>AI engineering</h3><p>HAUNT, terminal UI design and review states</p></a>
+<a href="?category=training#reports"><span>Training</span><h3>Security training</h3><p>Courses and learning records from KISA Academy</p></a>
+<a href="?category=web#reports"><span>Web</span><h3>Web Pentest</h3><p>SQL, browser security, access control and sessions</p></a><a href="?category=mobile#reports"><span>Mobile</span><h3>Mobile</h3><p>Android storage and runtime observations</p></a><a href="?category=ad#reports"><span>AD</span><h3>AD / Recon</h3><p>Nmap · LDAP · SMB · Kerberos · BloodHound</p></a><a href="?category=pwn#reports"><span>Pwn·System</span><h3>Pwn / Reverse</h3><p>Memory safety, debuggers and Python models</p></a><a href="?category=detection#reports"><span>Detection</span><h3>Detection</h3><p>Nessus, Snort, Suricata, YARA and Sigma</p></a><a href="?category=ai#reports"><span>AI</span><h3>AI / Tooling</h3><p>Model providers, MCP, Python launchers and evidence</p></a></div></section><section class="section section-muted" id="reports"><div class="page-shell"><div class="section-heading"><p class="eyebrow">DOCUMENT LIBRARY</p><h2>Library</h2><p>Search 42 English entries by topic or keyword. Lab reports and command references appear as study summaries.</p></div><div class="library-controls"><label class="search-label" for="report-search">Search titles and text</label><div class="search-row"><input aria-label="Search library" id="report-search" placeholder="HAUNT, Textual, mobile, Qwen…" type="search"/><button class="reset-button" id="reset-filters">Reset</button></div><div aria-label="Document types" class="filter-row type-filters" role="group"><button data-type-filter="all">All 42</button><button data-type-filter="report">Reports 33</button><button data-type-filter="cheatsheet">References 7</button><button data-type-filter="guide">Guides 2</button></div><div aria-label="Topics" class="filter-row" role="group"><button data-category-filter="all">All topics</button><button data-category-filter="engineering">Engineering</button><button data-category-filter="web">Web</button><button data-category-filter="mobile">Mobile</button><button data-category-filter="ad">AD</button><button data-category-filter="pwn">Pwn·System</button><button data-category-filter="reverse">Reverse</button><button data-category-filter="detection">Detection</button><button data-category-filter="ai">AI</button><button data-category-filter="training">Education</button><button data-category-filter="meta">Guides</button></div></div><div class="library-status"><span id="report-count" role="status">42 entries</span><span>9 per page</span></div><div class="report-grid">
+
+<a class="report-card" data-doc-card="" data-search="HAUNT · AI Bug Bounty Orchestrator A Python and Textual terminal workspace for following AI activity, reviewing items and preparing reports. Six views, two kinds of progress Dashboard shows recent runs, severity, token usage and remaining budget. Pipeline tracks eleven stages, elapsed time and stage details. Findings lets a reviewer filter by severity and inspect each item’s review status. Targets records programs and their boundaries. Report brings together quality checks and a redacted preview. Decepticon shows agent conversations, logs and history. Reading the demo Open the dashboard and watch the replay, or jump to the completed snapshot. All eleven stages can finish while two of the three findings still need review. Mark a row as reviewed and compare the dashboard count with the report preview. These controls share a single demo state. Closing the window resets the fictional records. Implementation The Python project uses Textual for terminal widgets and TCSS for layout. The browser demo recreates that interface with sample data. It has no connection to a running agent or persistent storage. engineering ai haunt-dashboard" data-tags="engineering ai" data-type="report" href="library/haunt-dashboard.html"><span class="card-label">Project overview</span><h3>HAUNT · AI Bug Bounty Orchestrator</h3><p>A Python and Textual terminal workspace for following AI activity, reviewing items and preparing reports.</p><div class="report-tags"><span>ENGINEERING</span><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="OWASP Juice Shop · Team project A team exercise in keeping AI-assisted work and independent observations separate. My role I shared responsibility for the lab review and handled the AI tooling portion. The project record distinguishes connecting an MCP service from gathering an observation in the training environment. What counted as evidence A service can answer a connection check even if the intended task never ran. The report treats the connection check and the separate lab observation as distinct events. That distinction keeps the team from attributing a result to the wrong tool. web ai juice-shop-team-project" data-tags="web ai" data-type="report" href="library/juice-shop-team-project.html"><span class="card-label">Lab summary</span><h3>OWASP Juice Shop · Team project</h3><p>A team exercise in keeping AI-assisted work and independent observations separate.</p><div class="report-tags"><span>WEB</span><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="SQL injection · Report sample A training report about keeping user input separate from database instructions. Reporting focus The report connects the application’s handling of an input with the behavior visible to a user. A database error alone leaves uncertainty about the affected data and the impact. Engineering takeaway Parameterized queries keep values separate from SQL structure. A useful remediation record also explains how the application handles errors and what normal behavior should remain after a change. web sql-injection-report-sample" data-tags="web" data-type="report" href="library/sql-injection-report-sample.html"><span class="card-label">Lab summary</span><h3>SQL injection · Report sample</h3><p>A training report about keeping user input separate from database instructions.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="Cross-site scripting · Report sample How browser rendering changes the meaning of untrusted text. Three contexts The study distinguishes reflected, stored and browser-side behavior. The important documentation detail is where content ends up, since text, attributes and scripts follow different rules. Defensive design Prefer text-only rendering for ordinary text. When an application intentionally supports rich content, describe the sanitization policy and which formatting is permitted. Screenshots should show the affected interface without personal data. web xss-report-sample" data-tags="web" data-type="report" href="library/xss-report-sample.html"><span class="card-label">Lab summary</span><h3>Cross-site scripting · Report sample</h3><p>How browser rendering changes the meaning of untrusted text.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="Login logic · Five implementation patterns A comparison of how applications represent identity and maintain sign-in state. Separate decisions A login screen, a server-side session and a permission check answer different questions. A visible page change is weak evidence about which account the server recognizes. Report structure For each pattern, distinguish expected behavior, observed behavior and the trust decision made by the server. Keep session values and account identifiers out of shared examples. web auth-login-logic-analysis" data-tags="web" data-type="report" href="library/auth-login-logic-analysis.html"><span class="card-label">Lab summary</span><h3>Login logic · Five implementation patterns</h3><p>A comparison of how applications represent identity and maintain sign-in state.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="A multi-model MCP workspace A configuration study separating model providers, tool interfaces and result records. Division of responsibilities The model provider handles language generation. MCP exposes tool interfaces. A coordinating layer connects requests, approvals and returned results. Separating these concerns makes a model change easier to discuss without implying that every connected service changed. Reading the record The workspace notes distinguish a catalog entry, an available service and a completed operation. A normalized result needs room for partial output and an error together. Repeated failures belong in the run history so a final summary does not hide them. Limits The configuration documents how components fit together. It provides no benchmark of model quality or claim that all catalog entries were running at the same time. ai multi-llm-mcp-workbench" data-tags="ai" data-type="report" href="library/multi-llm-mcp-workbench.html"><span class="card-label">Engineering notes</span><h3>A multi-model MCP workspace</h3><p>A configuration study separating model providers, tool interfaces and result records.</p><div class="report-tags"><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="Qwen · A shared Python launcher How one entry point keeps CLI, terminal and web interfaces on the same configuration. Why consolidate Separate launch paths made it difficult to tell which model and server each interface was using. Residual environment variables could override expectations, and the presence of another checkout could change which runtime started. One path for settings The batch file remains a compatibility wrapper. A Python launcher handles arguments and chooses chat, terminal UI, web UI or diagnostics. A shared loader reads config/runtime.json and passes the effective settings to each entry point. Precedence The local Python runtime is the default. Environment overrides require explicit permission, and external commands require a deliberate configuration choice. Diagnostics show the applied settings so the user can compare the selected model with the intended one. ai qwen-python-runtime" data-tags="ai" data-type="report" href="library/qwen-python-runtime.html"><span class="card-label">Engineering notes</span><h3>Qwen · A shared Python launcher</h3><p>How one entry point keeps CLI, terminal and web interfaces on the same configuration.</p><div class="report-tags"><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="Claude Hub and local language models How to divide coordination, routine processing and record keeping across models. Configuration The architecture places a coordinating model above local processing tasks. Hooks and an MCP interface connect activity with the audit record. The report can then distinguish what a model proposed from what a tool returned. Review boundary A local summary is useful for reading long records, but important conclusions still need the original context. Keep the source observation and the later interpretation distinguishable when presenting the result. ai claude-local-orchestration" data-tags="ai" data-type="report" href="library/claude-local-orchestration.html"><span class="card-label">Engineering notes</span><h3>Claude Hub and local language models</h3><p>How to divide coordination, routine processing and record keeping across models.</p><div class="report-tags"><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="Execution status and evidence A four-state vocabulary for interpreting incomplete AI tool results. What happened? Success means the output can be checked against the expected result. Partial success preserves usable output alongside the missing portion. Failure records where work stopped. Unknown means an interruption left the outcome unresolved. Why unknown matters A lost response does not tell us whether a task finished. For a report export, the file may already exist. A reviewer needs to establish what happened before deciding whether another attempt makes sense. Evidence trail Keep the original output, its location and its digest connected to the final interpretation. A saved plan is evidence of a plan. A token tracker shows that accounting exists, but cannot establish coverage of every model call. ai ai-execution-evidence" data-tags="ai" data-type="report" href="library/ai-execution-evidence.html"><span class="card-label">Engineering notes</span><h3>Execution status and evidence</h3><p>A four-state vocabulary for interpreting incomplete AI tool results.</p><div class="report-tags"><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="AI roles and human review A design for assigning work while preserving the source behind each conclusion. Roles A coordinator defines the sequence and handoffs. A specialist reviews the claims and their evidence. A local model helps organize repetitive records. A context selector chooses relevant material for longer requests. An approval step checks scope, and a record connects the eventual answer to its sources. Agreement and independence Three models can repeat the same mistaken inference from one shared excerpt. A reviewer should be able to see which inputs overlap and which observations are independent. Missing evidence remains an open question. Design limits The original log stays separate from the shortened input because summaries can omit a condition or an error. The design does not establish a measured reduction in cost or an improvement in accuracy. ai ai-role-orchestration-design" data-tags="ai" data-type="report" href="library/ai-role-orchestration-design.html"><span class="card-label">Design study</span><h3>AI roles and human review</h3><p>A design for assigning work while preserving the source behind each conclusion.</p><div class="report-tags"><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="Quantitative research · Architecture study A proposal for comparing model analyses against a shared snapshot of data. The comparison problem Two analysts can disagree simply because one saw newer data. A snapshot binds an observation time, source and quality status to a set of inputs. Separate checks flag missing, delayed or malformed records before analysis. Decision records Each analytical role receives the same snapshot. A separate policy review considers constraints. The decision record links the input version to the reasons given by each role, making a later comparison possible. Project status This is an architecture study. It documents no live orders, trading results or backtest performance. ai ai-quant-orchestrator-design" data-tags="ai" data-type="report" href="library/ai-quant-orchestrator-design.html"><span class="card-label">Design study</span><h3>Quantitative research · Architecture study</h3><p>A proposal for comparing model analyses against a shared snapshot of data.</p><div class="report-tags"><span>AI</span></div></a><a class="report-card" data-doc-card="" data-search="Munsik Kang · Portfolio guide A map of my Python work, AI design notes and security education. Where to start Explore the six HAUNT views for an interactive introduction. The Python example includes a runnable usage report with tests for month boundaries, missing data and invalid input. The AI section separates configuration records from proposed architectures. Reading the collection The library indexes 33 reports and project records, seven references and two guides. English lab summaries focus on learning outcomes and responsible documentation. The education section lists four KISA Academy courses. meta README" data-tags="meta" data-type="guide" href="library/README.html"><span class="card-label">Guide</span><h3>Munsik Kang · Portfolio guide</h3><p>A map of my Python work, AI design notes and security education.</p><div class="report-tags"><span>META</span></div></a><a class="report-card" data-doc-card="" data-search="Publication policy How I separate public learning notes from private material. Scope These records cover coursework, CTFs, authorized labs and environments I own. They are for defensive learning and technical reporting. The portfolio does not authorize testing any other system. Before publication Confirm the material can be shared. Remove real service names, customer information, private infrastructure details, account identifiers, passwords, tokens, keys and session values. Review screenshots for flags, hashes and personal details. Public examples Use fictional data where possible. Keep original certificates and private records outside the public repository. Publish only material appropriate for open distribution. meta SECURITY" data-tags="meta" data-type="guide" href="library/SECURITY.html"><span class="card-label">Guide</span><h3>Publication policy</h3><p>How I separate public learning notes from private material.</p><div class="report-tags"><span>META</span></div></a><a class="report-card" data-doc-card="" data-search="Field notes · Recording observations A compact reference for writing a clear lab record. Record State the learning goal, authorized setting, date and expected behavior. Describe the observation in neutral language and label any interpretation separately. Handoff Mark what remains unknown and remove identifiers. A reader should be able to distinguish direct evidence from a hypothesis even when the original author is unavailable. web ad pwn field-cheatsheet" data-tags="web ad pwn" data-type="cheatsheet" href="library/field-cheatsheet.html"><span class="card-label">Study reference</span><h3>Field notes · Recording observations</h3><p>A compact reference for writing a clear lab record.</p><div class="report-tags"><span>WEB</span><span>AD</span><span>PWN</span></div></a><a class="report-card" data-doc-card="" data-search="GDB and pwndbg · Debugging vocabulary A glossary for reading debugger captures in coursework. Program state A stack frame belongs to one function invocation. A backtrace shows the active chain of calls. A register value belongs to a particular instant in a running program. Documentation Describe which build and moment a screenshot represents. Values can change between runs, so a single capture illustrates one state rather than a universal property. pwn reverse gdb-pwndbg" data-tags="pwn reverse" data-type="cheatsheet" href="library/gdb-pwndbg.html"><span class="card-label">Study reference</span><h3>GDB and pwndbg · Debugging vocabulary</h3><p>A glossary for reading debugger captures in coursework.</p><div class="report-tags"><span>PWN</span><span>REVERSE</span></div></a><a class="report-card" data-doc-card="" data-search="IDA Free · Reading binary analysis notes How to label the different representations of a compiled program. Representations Disassembly describes machine instructions. Pseudocode is a reconstruction for the reader. A name supplied by an analyst is an interpretation and may differ from the original source. Confidence In a write-up, distinguish a recovered symbol from a descriptive name added later. Keep hypotheses about intent separate from the behavior actually observed in the training example. pwn reverse ida-shortcuts" data-tags="pwn reverse" data-type="cheatsheet" href="library/ida-shortcuts.html"><span class="card-label">Study reference</span><h3>IDA Free · Reading binary analysis notes</h3><p>How to label the different representations of a compiled program.</p><div class="report-tags"><span>PWN</span><span>REVERSE</span></div></a><a class="report-card" data-doc-card="" data-search="Nmap · Inventory terminology A reference for interpreting the limits of inventory records. Context A service label and a confirmed software version carry different levels of certainty. An inventory observation is tied to a particular date and environment. Reporting Document who owns a record, when it was collected and which fields remain unconfirmed. An incomplete record should not become a definitive claim about a system. ad nmap-commands" data-tags="ad" data-type="cheatsheet" href="library/nmap-commands.html"><span class="card-label">Study reference</span><h3>Nmap · Inventory terminology</h3><p>A reference for interpreting the limits of inventory records.</p><div class="report-tags"><span>AD</span></div></a><a class="report-card" data-doc-card="" data-search="Memory safety · Study checklist A review sheet for native-code coursework. Key questions Which component owns a buffer? What bounds define valid data? How long does that data remain valid? These questions organize the terminology used in the systems notes. Safe design Prefer bounded abstractions, explicit lengths and clear ownership. Record the expected response to an invalid input as part of the interface contract. pwn reverse pwn-checklist" data-tags="pwn reverse" data-type="cheatsheet" href="library/pwn-checklist.html"><span class="card-label">Study reference</span><h3>Memory safety · Study checklist</h3><p>A review sheet for native-code coursework.</p><div class="report-tags"><span>PWN</span><span>REVERSE</span></div></a><a class="report-card" data-doc-card="" data-search="Web security · Review principles A short reference for writing about web application controls. Responsibility Authentication establishes identity. Authorization decides what an identity may do. A session carries state between requests. A report should name the specific responsibility being discussed. Communication Explain the expected rule in plain language before describing an observed outcome. Keep the impact proportional to the available evidence. web web-pentest-checklist" data-tags="web" data-type="cheatsheet" href="library/web-pentest-checklist.html"><span class="card-label">Study reference</span><h3>Web security · Review principles</h3><p>A short reference for writing about web application controls.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="Web tools · Reading an HTTP record A reference for documenting HTTP examples without sharing sensitive material. Anatomy A request describes an intended operation. The response conveys a status, metadata and optional content. A successful transport status alone does not establish the business outcome. Privacy In public notes, replace identifiers with fictional labels and remove cookies, authorization data and personal information. Keep just enough structure to explain the observation. web web-pentest-commands" data-tags="web" data-type="cheatsheet" href="library/web-pentest-commands.html"><span class="card-label">Study reference</span><h3>Web tools · Reading an HTTP record</h3><p>A reference for documenting HTTP examples without sharing sensitive material.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="AI and MCP · Workflow records How a project log distinguishes a proposed action from a completed task. Accountability A model can suggest work that never takes place. This note organizes the distinction between a suggestion, a human decision and a recorded result. Review An AI summary needs to remain traceable to the evidence behind it. A missing result stays unresolved until a reviewer can account for it. ai web ai-mcp-bughunting-workflow" data-tags="ai web" data-type="report" href="library/ai-mcp-bughunting-workflow.html"><span class="card-label">Engineering notes</span><h3>AI and MCP · Workflow records</h3><p>How a project log distinguishes a proposed action from a completed task.</p><div class="report-tags"><span>AI</span><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="Track B · Learning map How web and mobile coursework connects with the rest of this collection. Web and mobile The web reports focus on how applications interpret data and enforce access rules. The Android study compares what code suggests with what a running training app actually does. Across subjects The detection notes add the perspective of an observer. The documentation guides describe how to publish those observations without exposing private records. meta b-track-learning-map" data-tags="meta" data-type="report" href="library/b-track-learning-map.html"><span class="card-label">Lab summary</span><h3>Track B · Learning map</h3><p>How web and mobile coursework connects with the rest of this collection.</p><div class="report-tags"><span>META</span></div></a><a class="report-card" data-doc-card="" data-search="BOF01 · Stack memory fundamentals A native-code exercise on memory boundaries and program stability. Learning objective A fixed-size buffer has a limited capacity. The study connects this simple constraint with the behavior of a program that receives more data than it can represent safely. Development lesson Make length and ownership visible in the interface. A useful error path preserves a predictable application state when input falls outside the contract. pwn bof01-writeup" data-tags="pwn" data-type="report" href="library/bof01-writeup.html"><span class="card-label">Lab summary</span><h3>BOF01 · Stack memory fundamentals</h3><p>A native-code exercise on memory boundaries and program stability.</p><div class="report-tags"><span>PWN</span></div></a><a class="report-card" data-doc-card="" data-search="BOF11 · Static and runtime evidence A comparison of IDA and GDB views of a classroom binary. Two views Static analysis represents possible program structure. A debugger capture represents one actual execution. The two views can differ in naming, layout and the amount of context available. Writing the comparison Label inferred function names and preserve the version of the program being discussed. A single observed run cannot establish every possible path. pwn reverse bof11-ida-gdb-writeup" data-tags="pwn reverse" data-type="report" href="library/bof11-ida-gdb-writeup.html"><span class="card-label">Lab summary</span><h3>BOF11 · Static and runtime evidence</h3><p>A comparison of IDA and GDB views of a classroom binary.</p><div class="report-tags"><span>PWN</span><span>REVERSE</span></div></a><a class="report-card" data-doc-card="" data-search="Apache HTTP Server · CVE-2021-41773 A historical case study in path normalization and access boundaries. Core concept Two components can interpret the same path differently. The report studies why an application’s understanding of a location needs to agree with the access policy applied to it. Scope This entry describes the historical learning topic. It makes no claim about a live service or the current status of a particular deployment. web cve-2021-41773-path-traversal" data-tags="web" data-type="report" href="library/cve-2021-41773-path-traversal.html"><span class="card-label">Lab summary</span><h3>Apache HTTP Server · CVE-2021-41773</h3><p>A historical case study in path normalization and access boundaries.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="DreamHack · Dream Casino A classroom example about randomness and the assumptions behind a simulation. Key distinction Repeatable sequences make simulations easier to reproduce. A security-sensitive decision has different requirements because prior observations must not disclose future choices. Reporting lesson Name the purpose of the random value before assessing the design. The same generator can be appropriate for one purpose and unsuitable for another. reverse dreamhack-dream-casino" data-tags="reverse" data-type="report" href="library/dreamhack-dream-casino.html"><span class="card-label">Lab summary</span><h3>DreamHack · Dream Casino</h3><p>A classroom example about randomness and the assumptions behind a simulation.</p><div class="report-tags"><span>REVERSE</span></div></a><a class="report-card" data-doc-card="" data-search="DreamHack · Browser security series A set of exercises on how browsers interpret application content. Rendering contexts HTML text, element attributes and script data follow different parsing rules. The series organizes the examples by the context in which a value appears. Design lesson Treat untrusted values as data throughout rendering. Describe the relevant output boundary and the intended display behavior in the report. web dreamhack-xss-writeup" data-tags="web" data-type="report" href="library/dreamhack-xss-writeup.html"><span class="card-label">Lab summary</span><h3>DreamHack · Browser security series</h3><p>A set of exercises on how browsers interpret application content.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="TryHackMe · Blue A historical Windows security lab centered on MS17-010. Learning focus The exercise provides context for discussing legacy network services, maintenance history and the impact of delayed updates. Scope of evidence The configuration of a deliberately vulnerable lab belongs to that exercise. It does not identify the patch status of a real organization. pwn htb-blue-writeup" data-tags="pwn" data-type="report" href="library/htb-blue-writeup.html"><span class="card-label">Lab summary</span><h3>TryHackMe · Blue</h3><p>A historical Windows security lab centered on MS17-010.</p><div class="report-tags"><span>PWN</span></div></a><a class="report-card" data-doc-card="" data-search="Hack The Box · Forest A directory-services lab about identity, groups and delegated rights. Access model An account’s effective permissions can reflect group membership and delegation. The write-up distinguishes the identity in use from the permissions associated with it. Review perspective Access records are easier to interpret when they name the resource, the role and the intended business reason for the permission. ad htb-forest-writeup" data-tags="ad" data-type="report" href="library/htb-forest-writeup.html"><span class="card-label">Lab summary</span><h3>Hack The Box · Forest</h3><p>A directory-services lab about identity, groups and delegated rights.</p><div class="report-tags"><span>AD</span></div></a><a class="report-card" data-doc-card="" data-search="Hack The Box · Search An identity case study spanning several Windows services. Trust boundaries Different services can represent the same identity in different ways. The lesson is to distinguish proof of identity from the permissions granted by each service. Documentation The summary preserves the conceptual relationship between services while omitting account material and the operational sequence from the lab. ad htb-search-writeup" data-tags="ad" data-type="report" href="library/htb-search-writeup.html"><span class="card-label">Lab summary</span><h3>Hack The Box · Search</h3><p>An identity case study spanning several Windows services.</p><div class="report-tags"><span>AD</span></div></a><a class="report-card" data-doc-card="" data-search="Hack The Box · Spookifier A web exercise about how a Mako template treats content. Core distinction Template instructions define how a document is constructed. User-provided values belong in the data supplied to that document. Mixing those roles changes the trust boundary. Design takeaway Keep template definitions under application control and describe which inputs are intended for display. This makes the rendering contract easier to review. web htb-spookifier-ssti" data-tags="web" data-type="report" href="library/htb-spookifier-ssti.html"><span class="card-label">Lab summary</span><h3>Hack The Box · Spookifier</h3><p>A web exercise about how a Mako template treats content.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="KISA Academy · Four courses, 252 hours Training completed between April and October 2026 in web, mobile and defensive security. April · 52 hours April 1–3, Security Products Fundamentals I, 21 hours on intrusion detection and prevention. April 6–19, Intermediate Bug Hunting, 10 hours online. April 22–24, Advanced Team Practice, 21 hours at KISA Academy. June to October · 200 hours June 25–October 3, Hunting Master Track B at HSpace in Gangnam, Seoul. The web and mobile curriculum connects to the application reports and Android studies in this portfolio. Publication The record includes course names, dates, hours and venues. Original certificates remain private because they include personal identifiers and certificate numbers. training kisa-training-certificates" data-tags="training" data-type="report" href="library/kisa-training-certificates.html"><span class="card-label">Course record</span><h3>KISA Academy · Four courses, 252 hours</h3><p>Training completed between April and October 2026 in web, mobile and defensive security.</p><div class="report-tags"><span>TRAINING</span></div></a><a class="report-card" data-doc-card="" data-search="Android · UnCrackable and AndroGoat Comparing code structure with runtime observations in mobile training applications. Study method The notes distinguish static observations from jadx and runtime material associated with Frida. A code representation describes possible behavior. A runtime record describes a particular session. Reporting focus Label the application and the context of each observation. Keep storage behavior, display behavior and assumptions about user data separate. The examples concern training applications. mobile mobile-hacking-writeup" data-tags="mobile" data-type="report" href="library/mobile-hacking-writeup.html"><span class="card-label">Lab summary</span><h3>Android · UnCrackable and AndroGoat</h3><p>Comparing code structure with runtime observations in mobile training applications.</p><div class="report-tags"><span>MOBILE</span></div></a><a class="report-card" data-doc-card="" data-search="Nessus and intrusion detection A comparison of assessment reports and observed network events. Two sources An assessment report describes a possible condition in a system. An IDS alert records an event matching a detection rule. Each answers a different question, even if their labels sound similar. Interpretation A useful training record keeps the source, timestamp and confidence of each observation visible. It separates the presence of a rule match from any conclusion about actual impact. detection nessus-ids-practice" data-tags="detection" data-type="report" href="library/nessus-ids-practice.html"><span class="card-label">Lab summary</span><h3>Nessus and intrusion detection</h3><p>A comparison of assessment reports and observed network events.</p><div class="report-tags"><span>DETECTION</span></div></a><a class="report-card" data-doc-card="" data-search="Active Directory · Trust relationships A study of identity relationships and how to describe them responsibly. Reading a diagram Accounts, groups and resources represent different kinds of objects. A relationship between objects is meaningful only when its direction and scope are clear. Limits A diagram describes a model of permissions at a point in time. It is not a record that an action occurred. The public summary omits environment-specific relationships. ad recon-ad-attack-path" data-tags="ad" data-type="report" href="library/recon-ad-attack-path.html"><span class="card-label">Lab summary</span><h3>Active Directory · Trust relationships</h3><p>A study of identity relationships and how to describe them responsibly.</p><div class="report-tags"><span>AD</span></div></a><a class="report-card" data-doc-card="" data-search="Reverse engineering · Python models A classroom exercise in representing compiled behavior with readable Python. Representation IDA’s view of compiled code and a Python model use different abstractions. A model documents the behavior the author understood, including assumptions about data types and value ranges. Confidence Agreement on a small set of examples supports only those examples. Documenting edge cases makes the limits of the reconstruction easier to explain. reverse reversing-solver-writeup" data-tags="reverse" data-type="report" href="library/reversing-solver-writeup.html"><span class="card-label">Lab summary</span><h3>Reverse engineering · Python models</h3><p>A classroom exercise in representing compiled behavior with readable Python.</p><div class="report-tags"><span>REVERSE</span></div></a><a class="report-card" data-doc-card="" data-search="BOF02 · Buffer boundaries A follow-up systems exercise about safe handling of variable-length data. Learning focus A program must distinguish the amount of data received from the storage available to hold it. The report connects memory layout terminology with the importance of that distinction. Development takeaway Define accepted lengths and an explicit response for oversized input. Keep invalid data from changing unrelated state. pwn system-hacking-writeup" data-tags="pwn" data-type="report" href="library/system-hacking-writeup.html"><span class="card-label">Lab summary</span><h3>BOF02 · Buffer boundaries</h3><p>A follow-up systems exercise about safe handling of variable-length data.</p><div class="report-tags"><span>PWN</span></div></a><a class="report-card" data-doc-card="" data-search="TryHackMe · The Cod Caper A lab report spanning a web application, operating system and local program. Organizing the record The exercise brings several layers of a system into a single narrative. The public summary separates application observations, account context and compiled program behavior. Lesson Each layer has its own evidence. A conclusion about an application does not establish what happened inside a separate process. web pwn thm-cod-caper-writeup" data-tags="web pwn" data-type="report" href="library/thm-cod-caper-writeup.html"><span class="card-label">Lab summary</span><h3>TryHackMe · The Cod Caper</h3><p>A lab report spanning a web application, operating system and local program.</p><div class="report-tags"><span>WEB</span><span>PWN</span></div></a><a class="report-card" data-doc-card="" data-search="TryHackMe · ICE A Windows lab about process identity and privileges. Identity and context A signed-in user, an application process and a background service may operate under different identities. A report needs to describe the context that actually produced an observation. Defensive perspective A clear service boundary limits unrelated responsibilities. Stating the intended permissions makes deviations easier to explain to a system owner. pwn thm-ice-windows-privesc" data-tags="pwn" data-type="report" href="library/thm-ice-windows-privesc.html"><span class="card-label">Lab summary</span><h3>TryHackMe · ICE</h3><p>A Windows lab about process identity and privileges.</p><div class="report-tags"><span>PWN</span></div></a><a class="report-card" data-doc-card="" data-search="TryHackMe · Linux permissions review Study notes on ownership, groups and process authority. Permission model File ownership, group membership and process identity all affect how an operation is evaluated. Each describes a different part of the operating system’s decision. Writing the review Separate normal administrative functionality from an unintended grant of authority. Document the expected responsibility of the account before drawing conclusions. pwn web thm-linux-privesc-review" data-tags="pwn web" data-type="report" href="library/thm-linux-privesc-review.html"><span class="card-label">Lab summary</span><h3>TryHackMe · Linux permissions review</h3><p>Study notes on ownership, groups and process authority.</p><div class="report-tags"><span>PWN</span><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="Web review · Input, rendering and access A comparison of input handling, browser behavior and object-level authorization. Separate responsibilities Input handling determines how a value is parsed. Rendering determines how it appears to a reader. Object authorization determines whether that reader should receive the object at all. Design takeaway A value can be well formed and safe to display while still belonging to another user. Resource-level access decisions need their own explicit policy. web web-fuzzing-xss-review-notes" data-tags="web" data-type="report" href="library/web-fuzzing-xss-review-notes.html"><span class="card-label">Lab summary</span><h3>Web review · Input, rendering and access</h3><p>A comparison of input handling, browser behavior and object-level authorization.</p><div class="report-tags"><span>WEB</span></div></a><a class="report-card" data-doc-card="" data-search="Windows security · The privilege model A conceptual introduction to identities and access decisions on Windows. Terms An identity represents a principal. A process carries a security context. A resource has access rules. Privileges and object permissions have different roles in the final decision. Reporting focus Use the narrowest accurate description of the observed permission. An operation on one resource is not evidence of unrestricted control over the system. pwn windows-lpe-topic1" data-tags="pwn" data-type="report" href="library/windows-lpe-topic1.html"><span class="card-label">Lab summary</span><h3>Windows security · The privilege model</h3><p>A conceptual introduction to identities and access decisions on Windows.</p><div class="report-tags"><span>PWN</span></div></a></div><p class="empty-state" hidden="" id="report-empty">No matches. Try another topic or keyword.</p><div class="pagination"><button aria-label="Previous page" id="page-previous">← Back</button><span aria-live="polite" id="page-label">1 / 5</span><button aria-label="Next page" id="page-next">Next →</button></div><noscript><p>With JavaScript off, all entries appear on one page.</p></noscript></div></section>
+<section class="section page-shell" id="docs"><div class="section-heading"><p class="eyebrow">QUICK REFERENCE</p><h2>Reference notes and guides</h2><p>Short English study notes on documentation, debugging and security concepts.</p></div><div class="docs-grid"><a href="library/README.html"><span>Munsik Kang · Portfolio guide</span><span aria-hidden="true">↗</span></a><a href="library/SECURITY.html"><span>Publication policy</span><span aria-hidden="true">↗</span></a><a href="library/field-cheatsheet.html"><span>Field notes · Recording observations</span><span aria-hidden="true">↗</span></a><a href="library/gdb-pwndbg.html"><span>GDB and pwndbg · Debugging vocabulary</span><span aria-hidden="true">↗</span></a><a href="library/ida-shortcuts.html"><span>IDA Free · Reading binary analysis notes</span><span aria-hidden="true">↗</span></a><a href="library/nmap-commands.html"><span>Nmap · Inventory terminology</span><span aria-hidden="true">↗</span></a><a href="library/pwn-checklist.html"><span>Memory safety · Study checklist</span><span aria-hidden="true">↗</span></a><a href="library/web-pentest-checklist.html"><span>Web security · Review principles</span><span aria-hidden="true">↗</span></a><a href="library/web-pentest-commands.html"><span>Web tools · Reading an HTTP record</span><span aria-hidden="true">↗</span></a></div></section><section class="section section-muted" id="about"><div class="page-shell about-layout"><div><p class="eyebrow">PROFILE &amp; CONTACT</p><h2>Munsik Kang</h2><p class="profile-role">Web &amp; mobile security · Python development</p>
+<ol aria-label="Education and development" class="history">
+<li><time datetime="2026-12">2026.12</time><a href="library/haunt-dashboard.html">HAUNT · AI orchestration ↗</a></li>
+<li><span>2026.06–10</span><a href="library/kisa-training-certificates.html">Web &amp; mobile training · 200h ↗</a></li>
+<li><time datetime="2026-04">2026.04</time><a href="library/kisa-training-certificates.html">Three KISA courses · 52h ↗</a></li>
+</ol><a class="email-link" href="mailto:kms986334@gmail.com">kms986334@gmail.com ↗</a><div class="contact-actions"><button class="button ghost" data-copy-email="">Copy email</button><a class="button ghost" href="https://github.com/kang9863" rel="noopener" target="_blank">GitHub ↗</a></div><p id="copy-status" role="status"></p></div><div class="training-panel"><p class="eyebrow">KISA TRAINING</p><h3>4 courses · 252 hours</h3><article><div><h4>Hunting Master · Track B</h4><p>Jun 25 – Oct 3, 2026 · Web &amp; mobile · HSpace, Seoul</p></div><strong>200h</strong></article><article><div><h4>Advanced team practice · Cohort 2</h4><p>Apr 22–24, 2026 · KISA Academy</p></div><strong>21h</strong></article><article><div><h4>Intermediate bug hunting · Cohort 4</h4><p>Apr 6–19, 2026 · Online</p></div><strong>10h</strong></article><article><div><h4>Security products · Fundamentals I</h4><p>Apr 1–3, 2026 · Intrusion detection and prevention</p></div><strong>21h</strong></article><a class="inline-link" href="library/kisa-training-certificates.html">Full training record ↗</a></div></div></section></main><footer class="site-footer page-shell"><span>© 2026 Munsik Kang · kang9863</span><p>Security coursework and software projects</p><a href="./#home">Back to top ↑</a><a href="https://kang9863.github.io/security-portfolio/">Korean edition ↗</a></footer></body></html>
